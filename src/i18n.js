@@ -11,6 +11,7 @@ const resources = {
       "Projects": "Projects",
       "Hobbies": "Hobbies",
       "About this page": "About this page",
+      "Language": "Language",
 
       "Daniel Gustavo Rodriguez Jimenez": "Daniel Gustavo Rodriguez Jimenez",
       "Full-Stack Software Engineer": "Full-Stack Software Engineer",
@@ -104,6 +105,7 @@ const resources = {
       "Projects": "Proyectos",
       "Hobbies": "Pasatiempos",
       "About this page": "Sobre esta página",
+      "Language": "Idioma",
 
       "Daniel Gustavo Rodriguez Jimenez": "Daniel Gustavo Rodríguez Jiménez",
       "Full-Stack Software Engineer": "Ingeniero de Software Full-Stack",
@@ -189,11 +191,37 @@ const resources = {
   }
 };
 
+export const SUPPORTED_LANGUAGES = ['en', 'es'];
+export const LANGUAGE_STORAGE_KEY = 'language';
+
+// Priority: language the visitor chose before > browser language > English.
+function getInitialLanguage() {
+  try {
+    const saved = localStorage.getItem(LANGUAGE_STORAGE_KEY);
+    if (SUPPORTED_LANGUAGES.includes(saved)) return saved;
+  } catch {
+    // localStorage can be unavailable (privacy mode, blocked storage)
+  }
+
+  const browserLanguages = navigator.languages?.length ? navigator.languages : [navigator.language];
+  const match = browserLanguages
+    .map((lang) => lang?.slice(0, 2).toLowerCase())
+    .find((lang) => SUPPORTED_LANGUAGES.includes(lang));
+  return match || 'en';
+}
+
+// Keep <html lang> in sync so screen readers, translators and search engines
+// know which language the page is in.
+i18n.on('languageChanged', (lng) => {
+  document.documentElement.lang = lng;
+});
+
 i18n
   .use(initReactI18next)
   .init({
     resources,
-    lng: 'en',
+    lng: getInitialLanguage(),
+    supportedLngs: SUPPORTED_LANGUAGES,
     fallbackLng: 'en',
     interpolation: {
       escapeValue: false
