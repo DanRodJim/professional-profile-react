@@ -1,6 +1,61 @@
 # Professional Profile
 
-Project created with React + Vite, CSS and JavaScript. 
-This is just a little about myself, I am a very versatile and adaptative Software Engineer so everyone who sees my profile can be sure that I'm in constant evolution and I'm always looking for new challenges.
+Personal portfolio of **Daniel Gustavo Rodríguez Jiménez**, Full-Stack Software Engineer from Costa Rica.
+I'm a versatile and adaptable engineer, always evolving and looking for new challenges. This site shows a bit about me: my studies, skills, experience, projects and hobbies.
 
-Take a look of this project here: https://professional-profile-danrodjim.vercel.app/
+**Live site:** https://professional-profile-danrodjim.vercel.app/
+
+## Features
+
+- **Bilingual (English / Spanish).** Picks the visitor's browser language on the first visit, remembers an explicit choice, and keeps `<html lang>` in sync.
+- **Pages:** Main, Studies, Skills, Experience, Projects, Hobbies, About and a 404 page for unknown routes.
+- **Accessible components:** keyboard-friendly skill tabs (WAI-ARIA tabs pattern), collapsible sections with `aria-expanded`, and a hobbies carousel with keyboard arrows, swipe, autoplay and accessible dots.
+- **Lightweight:** inline SVG icons (no icon font), WebP images, no UI framework.
+- **Ready to share:** SEO description, Open Graph and Twitter card tags with a preview image, plus favicons for browsers and iOS.
+
+## Tech stack
+
+- [React 19](https://react.dev/) + [Vite](https://vite.dev/) (JavaScript/JSX)
+- [React Router](https://reactrouter.com/) for client-side routing
+- [i18next](https://www.i18next.com/) + react-i18next for translations
+- Hand-written CSS
+- Deployed on [Vercel](https://vercel.com/) with Vercel Analytics
+
+## Getting started
+
+Requires [Node.js](https://nodejs.org/) (a version supported by Vite).
+
+```bash
+npm install
+npm run dev       # development server
+npm run build     # production build to dist/
+npm run preview   # serve the production build locally
+npm run lint      # ESLint
+```
+
+## Project structure
+
+```
+public/                 Static files served as-is (favicons, social preview image)
+src/
+  main.jsx              Entry point (React root, i18n, Vercel Analytics)
+  App.jsx               Routes and global stylesheet imports
+  i18n.js               All English and Spanish translations + language detection
+  components/           Layout, Header, Nav, Footer, LanguageSelector, Slider, Icons
+  pages/                One component per route
+  styles/               Global CSS files
+  assets/images/        Images imported by the pages
+vercel.json             Rewrites every path to index.html so deep links work
+```
+
+## Editing content
+
+- **Text:** every visible string goes through `t('...')` and must exist under both `en` and `es` in `src/i18n.js`, with the same key.
+- **Experience and projects:** add an entry to the data array at the top of `src/pages/Experience.jsx` or `src/pages/Projects.jsx`.
+- **Skills:** edit `hardSkills` (name and level from 1 to 10) or `softSkills` in `src/pages/Skills.jsx`.
+- **New page:** create it in `src/pages/`, add a `<Route>` in `src/App.jsx` before the catch-all `*` route, and add a link in `src/components/Nav.jsx`.
+- **Icons:** add a component to `src/components/Icons.jsx`; icons are sized with `font-size`.
+
+## Credits
+
+Icons from [Bootstrap Icons](https://icons.getbootstrap.com/) (MIT License).
