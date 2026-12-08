@@ -63,58 +63,59 @@ function Studies() {
     }
   ];
   
+  const renderSection = (id, title, maxHeight, children) => {
+    const open = openCollapsible === id;
+    return (
+      <div className="collapsible-wrapper">
+        <button
+          type="button"
+          id={`collapsible-${id}`}
+          className={`collapsible ${open ? 'active' : ''}`}
+          onClick={() => toggleCollapsible(id)}
+          aria-expanded={open}
+          aria-controls={`collapsible-content-${id}`}
+        >
+          {title}
+        </button>
+        <div
+          id={`collapsible-content-${id}`}
+          role="region"
+          aria-labelledby={`collapsible-${id}`}
+          className="collapsible-content"
+          inert={!open}
+          style={{
+            maxHeight: open ? maxHeight : '0',
+            opacity: open ? '1' : '0'
+          }}
+        >
+          {children}
+        </div>
+      </div>
+    );
+  };
+
   return (
     <>
-      <div className="collapsible-wrapper">
-        <button 
-          type="button" 
-          className={`collapsible ${openCollapsible === 'university' ? 'active' : ''}`}
-          onClick={() => toggleCollapsible('university')}
-        >
-          {t('University')}
-        </button>
-        <div 
-          className="collapsible-content"
-          style={{
-            maxHeight: openCollapsible === 'university' ? '1000px' : '0',
-            opacity: openCollapsible === 'university' ? '1' : '0'
-          }}
-        >
-          <p>{t('university_description')}</p>
-        </div>
-      </div>
-      
-      <div className="collapsible-wrapper">
-        <button 
-          type="button" 
-          className={`collapsible ${openCollapsible === 'certifications' ? 'active' : ''}`}
-          onClick={() => toggleCollapsible('certifications')}
-        >
-          {t('Certifications')}
-        </button>
-        <div 
-          className="collapsible-content"
-          style={{
-            maxHeight: openCollapsible === 'certifications' ? '2000px' : '0',
-            opacity: openCollapsible === 'certifications' ? '1' : '0'
-          }}
-        >
-          <ul className="certifications-list">
-            {certifications.map((cert) => (
-              <li key={cert.url}>
-                <a
-                  href={cert.url}
-                  title={`${cert.title} - ${cert.platform}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  {cert.title}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </div>
+      {renderSection('university', t('University'), '1000px', (
+        <p>{t('university_description')}</p>
+      ))}
+
+      {renderSection('certifications', t('Certifications'), '2000px', (
+        <ul className="certifications-list">
+          {certifications.map((cert) => (
+            <li key={cert.url}>
+              <a
+                href={cert.url}
+                title={`${cert.title} - ${cert.platform}`}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {cert.title}
+              </a>
+            </li>
+          ))}
+        </ul>
+      ))}
     </>
   );
 }

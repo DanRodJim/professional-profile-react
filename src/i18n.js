@@ -50,6 +50,7 @@ const resources = {
       
       "Hard Skills": "Hard Skills",
       "Soft Skills": "Soft Skills",
+      "Level {{level}} out of 10": "Level {{level}} out of 10",
       "These are my hard skills and the level of mastery I have in them:": "These are my hard skills and the level of mastery I have in them:",
       "These are some attributes that define me as a worker and as a person:": "These are some attributes that define me as a worker and as a person:",
       
@@ -121,6 +122,7 @@ const resources = {
       
       "Hard Skills": "Habilidades Técnicas",
       "Soft Skills": "Habilidades Blandas",
+      "Level {{level}} out of 10": "Nivel {{level}} de 10",
       "These are my hard skills and the level of mastery I have in them:": "Estas son mis habilidades técnicas y el nivel de dominio que tengo en ellas:",
       "These are some attributes that define me as a worker and as a person:": "Estos son algunos atributos que me definen como trabajador y como persona:",
       

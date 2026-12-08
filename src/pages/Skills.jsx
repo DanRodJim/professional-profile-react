@@ -1,10 +1,16 @@
-import { useState } from 'react';
+import { useState, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
+
+const TABS = [
+  { id: 'hard', label: 'Hard Skills' },
+  { id: 'soft', label: 'Soft Skills' }
+];
 
 function Skills() {
   const { t } = useTranslation();
   const [activeTab, setActiveTab] = useState('hard');
-  
+  const tabRefs = useRef({});
+
   const hardSkills = [
     { name: 'Node.js', level: 8 },
     { name: 'Python', level: 8 },
@@ -30,7 +36,7 @@ function Skills() {
     { name: 'Java', level: 2 },
     { name: 'C#', level: 2 }
   ];
-  
+
   const softSkills = [
     'Problem Solving',
     'Adaptable',
@@ -45,60 +51,91 @@ function Skills() {
     'Focused on solutions',
     'Attention to detail'
   ];
-  
+
+  // WAI-ARIA tabs pattern: arrows/Home/End move between tabs and activate them.
+  const handleTabKeyDown = (e) => {
+    const index = TABS.findIndex((tab) => tab.id === activeTab);
+    let next;
+    if (e.key === 'ArrowRight') next = (index + 1) % TABS.length;
+    else if (e.key === 'ArrowLeft') next = (index - 1 + TABS.length) % TABS.length;
+    else if (e.key === 'Home') next = 0;
+    else if (e.key === 'End') next = TABS.length - 1;
+    else return;
+
+    e.preventDefault();
+    const nextId = TABS[next].id;
+    setActiveTab(nextId);
+    tabRefs.current[nextId]?.focus();
+  };
+
   return (
     <div className="tabs">
-      <div className="tab-buttons">
-        <button 
-          className={`tab-btn ${activeTab === 'hard' ? 'active' : ''}`}
-          onClick={() => setActiveTab('hard')}
-          data-tab="tab-skills"
-        >
-          {t('Hard Skills')}
-        </button>
-        <button 
-          className={`tab-btn ${activeTab === 'soft' ? 'active' : ''}`}
-          onClick={() => setActiveTab('soft')}
-          data-tab="tab-other"
-        >
-          {t('Soft Skills')}
-        </button>
+      <div className="tab-buttons" role="tablist" onKeyDown={handleTabKeyDown}>
+        {TABS.map((tab) => {
+          const selected = activeTab === tab.id;
+          return (
+            <button
+              key={tab.id}
+              ref={(el) => { tabRefs.current[tab.id] = el; }}
+              type="button"
+              role="tab"
+              id={`tab-${tab.id}`}
+              aria-selected={selected}
+              aria-controls={`panel-${tab.id}`}
+              tabIndex={selected ? 0 : -1}
+              className={`tab-btn ${selected ? 'active' : ''}`}
+              onClick={() => setActiveTab(tab.id)}
+            >
+              {t(tab.label)}
+            </button>
+          );
+        })}
       </div>
-      
+
       <div className="tab-content">
-        {activeTab === 'hard' && (
-          <div id="tab-skills" className="tab-panel active">
-            <h2>{t('These are my hard skills and the level of mastery I have in them:')}</h2>
-            <ul className="skills-list">
-              {hardSkills.map((skill, index) => (
-                <li key={index}>
-                  <span className="skill-name">{skill.name}</span>
-                  <span 
-                    className="stars" 
-                    data-level={skill.level}
-                    role="img"
-                    aria-label={`Level ${skill.level} out of 10 in ${skill.name}`}
-                  >
-                    <span className="stars-tooltip">{skill.name} {skill.level}/10</span>
-                  </span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        )}
-        
-        {activeTab === 'soft' && (
-          <div id="tab-other" className="tab-panel active">
-            <h2>{t('These are some attributes that define me as a worker and as a person:')}</h2>
-            <ul className="skills-list">
-              {softSkills.map((skill, index) => (
-                <li key={index}>
-                  <span className="skill-name">{t(skill)}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        )}
+        <div
+          id="panel-hard"
+          role="tabpanel"
+          aria-labelledby="tab-hard"
+          tabIndex={0}
+          hidden={activeTab !== 'hard'}
+          className={`tab-panel ${activeTab === 'hard' ? 'active' : ''}`}
+        >
+          <h2>{t('These are my hard skills and the level of mastery I have in them:')}</h2>
+          <ul className="skills-list">
+            {hardSkills.map((skill) => (
+              <li key={skill.name}>
+                <span className="skill-name">{skill.name}</span>
+                <span
+                  className="stars"
+                  data-level={skill.level}
+                  role="img"
+                  aria-label={t('Level {{level}} out of 10', { level: skill.level })}
+                >
+                  <span className="stars-tooltip">{skill.name} {skill.level}/10</span>
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div
+          id="panel-soft"
+          role="tabpanel"
+          aria-labelledby="tab-soft"
+          tabIndex={0}
+          hidden={activeTab !== 'soft'}
+          className={`tab-panel ${activeTab === 'soft' ? 'active' : ''}`}
+        >
+          <h2>{t('These are some attributes that define me as a worker and as a person:')}</h2>
+          <ul className="skills-list">
+            {softSkills.map((skill) => (
+              <li key={skill}>
+                <span className="skill-name">{t(skill)}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
     </div>
   );
