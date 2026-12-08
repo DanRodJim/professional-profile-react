@@ -17,10 +17,8 @@ function Nav() {
   
   return (
     <nav>
-      {}
       <LanguageSelector />
       
-      {}
       <button 
         className={`menu-toggle ${menuOpen ? 'active' : ''}`}
         onClick={toggleMenu}
@@ -31,7 +29,6 @@ function Nav() {
         <span></span>
       </button>
       
-      {}
       <ul id="navMenu" className={menuOpen ? 'active' : ''}>
         <li>
           <NavLink 

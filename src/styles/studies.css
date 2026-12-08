@@ -55,3 +55,6 @@
 .certifications-list {
     margin: 18px 0 0 18px;
 }
+.certifications-list li + li {
+    margin-top: 1em;
+}

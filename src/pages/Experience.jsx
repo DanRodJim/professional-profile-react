@@ -45,7 +45,7 @@ function Experience() {
         </p>
         <p><strong>{t('Some of my responsibilities and achievements:')}</strong></p>
         <ul className="experience-list">
-          <li>{t('Migration of a project from Ruby on Rail version 5 to Ruby on Rails version 6.')}</li>
+          <li>{t('Migration of a project from Ruby on Rails version 5 to Ruby on Rails version 6.')}</li>
           <li>{t('This internship was part of the prize for winning a programming contest.')}</li>
         </ul>
         <p className="tech-stack">

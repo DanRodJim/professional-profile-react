@@ -106,7 +106,6 @@ function Slider({ slides }) {
         ))}
       </div>
       
-      {}
       <button 
         className="slider-btn prev" 
         onClick={() => { 
@@ -128,7 +127,6 @@ function Slider({ slides }) {
         <i className="fa-solid fa-chevron-right"></i>
       </button>
       
-      {}
       <div className="slider-dots">
         {slides.map((_, index) => (
           <span

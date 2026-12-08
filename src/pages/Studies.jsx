@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
 function Studies() {
@@ -65,7 +65,6 @@ function Studies() {
   
   return (
     <>
-      {}
       <div className="collapsible-wrapper">
         <button 
           type="button" 
@@ -85,7 +84,6 @@ function Studies() {
         </div>
       </div>
       
-      {}
       <div className="collapsible-wrapper">
         <button 
           type="button" 
@@ -101,25 +99,20 @@ function Studies() {
             opacity: openCollapsible === 'certifications' ? '1' : '0'
           }}
         >
-          <p>
-            <ul className="certifications-list">
-              {certifications.map((cert, index) => (
-                <React.Fragment key={index}>
-                  <li>
-                    <a 
-                      href={cert.url} 
-                      title={`${cert.title} - ${cert.platform}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      {cert.title}
-                    </a>
-                  </li>
-                  {index < certifications.length - 1 && <br />}
-                </React.Fragment>
-              ))}
-            </ul>
-          </p>
+          <ul className="certifications-list">
+            {certifications.map((cert) => (
+              <li key={cert.url}>
+                <a
+                  href={cert.url}
+                  title={`${cert.title} - ${cert.platform}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {cert.title}
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </>

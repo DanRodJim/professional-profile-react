@@ -33,15 +33,15 @@ function Skills() {
   
   const softSkills = [
     'Problem Solving',
-    'Adaptative',
-    'Continuos Learning',
+    'Adaptable',
+    'Continuous Learning',
     'Assertive communication',
     'Empathic',
     'Proactive',
     'Time management and self-management',
     'Critical thinking',
     'Responsible',
-    'Teamwork and Colaboration',
+    'Teamwork and Collaboration',
     'Focused on solutions',
     'Attention to detail'
   ];
@@ -68,7 +68,7 @@ function Skills() {
       <div className="tab-content">
         {activeTab === 'hard' && (
           <div id="tab-skills" className="tab-panel active">
-            <h2>{t('This are my hard skills and the level of mastering I have on them:')}</h2>
+            <h2>{t('These are my hard skills and the level of mastery I have in them:')}</h2>
             <ul className="skills-list">
               {hardSkills.map((skill, index) => (
                 <li key={index}>

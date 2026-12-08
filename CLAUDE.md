@@ -1,0 +1,29 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## Project
+
+Personal portfolio/profile site built with React 19 + Vite (plain JavaScript/JSX, no TypeScript) and hand-written CSS. Deployed on Vercel at https://professional-profile-danrodjim.vercel.app/ (Vercel Analytics is mounted in `src/main.jsx`).
+
+## Commands
+
+```bash
+npm run dev       # Vite dev server
+npm run build     # production build to dist/
+npm run preview   # serve the built dist/
+npm run lint      # ESLint (flat config in eslint.config.js)
+```
+
+There is no test framework configured.
+
+## Architecture
+
+- **Routing**: `vercel.json` rewrites all paths to `index.html` so deep links work with `BrowserRouter`. `src/App.jsx` defines all routes with `react-router-dom` (`BrowserRouter`). Every page is a child of `components/Layout.jsx`, which renders `Header`, `Nav`, the page via `<Outlet />` inside `#content`, and `Footer`. Adding a page means: create it in `src/pages/`, add a `<Route>` in `App.jsx`, and add a `NavLink` in `components/Nav.jsx`.
+- **i18n**: All translations (English `en` and Spanish `es`) live inline in `src/i18n.js` as a single `resources` object; default and fallback language is `en`. Keys are mostly the full English sentence itself (e.g. `t('Some of my responsibilities and achievements:')`), with a few short keys for long paragraphs (`main_intro`, `university_description`). Any user-visible text added to a page must be added under **both** `en` and `es`, using the identical key. `LanguageSelector` switches language via `i18n.changeLanguage`.
+- **Styles**: Global stylesheets in `src/styles/` are all imported once in `App.jsx` (not per component). Icons come from Font Awesome loaded via CDN in `index.html` (`<i className="fa-solid ...">`).
+- **Images**: Imported as modules from `src/assets/images/` so Vite fingerprints them. `components/Slider.jsx` is a reusable carousel (autoplay, keyboard arrows, swipe) that takes `slides: [{ image, title, description }]` where `title`/`description` are i18n keys translated inside the slider (see `pages/Hobbies.jsx`).
+
+## Lint notes
+
+`no-unused-vars` ignores identifiers matching `^[A-Z_]` (so unused capitalized imports/components won't be flagged). `react-refresh` and `react-hooks` recommended rules are enabled.
