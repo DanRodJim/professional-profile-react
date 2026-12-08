@@ -1,10 +1,10 @@
 import { useTranslation } from 'react-i18next';
 import Slider from '../components/Slider';
 
-import travelImg from '../assets/images/travel.jpeg';
-import soccerImg from '../assets/images/soccer.jpg';
-import gamingImg from '../assets/images/videogames.jpg';
-import animeImg from '../assets/images/animemanga.jpg';
+import travelImg from '../assets/images/travel.webp';
+import soccerImg from '../assets/images/soccer.webp';
+import gamingImg from '../assets/images/videogames.webp';
+import animeImg from '../assets/images/animemanga.webp';
 
 function Hobbies() {
   const { t } = useTranslation();
