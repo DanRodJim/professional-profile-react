@@ -7,6 +7,7 @@ import Experience from './pages/Experience';
 import Projects from './pages/Projects';
 import Hobbies from './pages/Hobbies';
 import About from './pages/About';
+import NotFound from './pages/NotFound';
 
 import './styles/styles.css';
 import './styles/skills.css';
@@ -27,6 +28,7 @@ function App() {
           <Route path="projects" element={<Projects />} />
           <Route path="hobbies" element={<Hobbies />} />
           <Route path="about" element={<About />} />
+          <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
     </Router>

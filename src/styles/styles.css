@@ -305,3 +305,35 @@ a:hover {
         font-size: 1.2rem;
     }
 }
+#content .not-found,
+#content .not-found h2,
+#content .not-found p {
+    text-align: center;
+}
+
+#content .not-found-code {
+    font-size: 96px;
+    font-weight: 700;
+    line-height: 1;
+    margin: 10px 0 0;
+    color: rgb(37, 99, 235);
+}
+
+.not-found-link {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    border-radius: 6px;
+    background-color: rgb(37, 99, 235);
+    color: rgb(229, 231, 235);
+    text-decoration: none;
+}
+
+.not-found-link:hover {
+    background-color: rgb(29, 78, 216);
+    color: rgb(229, 231, 235);
+}
+
+#content .not-found {
+    padding: 30px 20px 40px;
+}

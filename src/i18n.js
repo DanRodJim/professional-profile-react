@@ -92,6 +92,10 @@ const resources = {
       "University": "University",
       "university_description": "I graduated from the Costa Rica Institute of Technology with a Bachelor's degree in Computer Engineering. I must say that my time at university was very important because of the amount I learned, not only about my field of study but also about aspects of life and even about myself. During my university years, I had many experiences, both good and bad; I faced setbacks and made mistakes from which I had to learn and overcome. Beyond my talent, I also had to demonstrate a strong attitude and great effort to earn my degree, and now I can proudly say that I succeeded and overcame a huge challenge that is now the cornerstone of my professional career.",
       "Certifications": "Certifications",
+
+      "Page not found": "Page not found",
+      "The page you are looking for doesn't exist or has been moved.": "The page you are looking for doesn't exist or has been moved.",
+      "Back to home": "Back to home",
       
     }
   },
@@ -186,6 +190,10 @@ const resources = {
       "University": "Universidad",
       "university_description": "Soy graduado del Tecnológico de Costa Rica en la carrera de Ingeniería en Computación con el grado de bachillerato universitario. Debo decir que mi paso por la universidad fue muy importante por la cantidad de cosas que aprendí, no solo sobre la carrera sino también sobre aspectos de la vida e incluso sobre mi mismo. Durante la universidad tuve muchas experiencias, buenas y malas, tuve tropiezos y errores de los que tuve que aprender y levantarme. Más allá de mi talento, tuve también que poner una gran actitud y esfuerzo para lograr obtener mi título universitario y ahora con orgullo puedo decir que logré salir adelante y superar un reto enorme que ahora es la piedra angular de mi carrera profesional.",
       "Certifications": "Certificaciones",
+
+      "Page not found": "Página no encontrada",
+      "The page you are looking for doesn't exist or has been moved.": "La página que buscas no existe o fue movida.",
+      "Back to home": "Volver al inicio",
       
     }
   }
