@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
+import { ArrowLeftIcon } from '../components/Icons';
 
 function NotFound() {
   const { t } = useTranslation();
@@ -15,7 +16,7 @@ function NotFound() {
       <h2>{t('Page not found')}</h2>
       <p>{t("The page you are looking for doesn't exist or has been moved.")}</p>
       <Link to="/" className="not-found-link">
-        <i className="fa-solid fa-arrow-left" aria-hidden="true"></i> {t('Back to home')}
+        <ArrowLeftIcon /> {t('Back to home')}
       </Link>
     </div>
   );

@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
+import { ChevronLeftIcon, ChevronRightIcon } from './Icons';
 
 const AUTOPLAY_MS = 5000;
 const SWIPE_THRESHOLD = 50;
@@ -82,14 +83,14 @@ function Slider({ slides }) {
         onClick={prevSlide}
         aria-label="Previous slide"
       >
-        <i className="fa-solid fa-chevron-left"></i>
+        <ChevronLeftIcon />
       </button>
       <button
         className="slider-btn next"
         onClick={nextSlide}
         aria-label="Next slide"
       >
-        <i className="fa-solid fa-chevron-right"></i>
+        <ChevronRightIcon />
       </button>
 
       <div className="slider-dots">

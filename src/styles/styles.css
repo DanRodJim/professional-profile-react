@@ -226,6 +226,13 @@ footer {
     transform: translateY(-2px);
 }
 
+/* Inline SVG icons (components/Icons.jsx): sized by font-size like an icon font */
+.icon {
+    width: 1em;
+    height: 1em;
+    vertical-align: -0.125em;
+}
+
 a {
     color: rgb(37, 99, 235);
     text-decoration: none;
