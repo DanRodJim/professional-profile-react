@@ -4,6 +4,7 @@ import Main from './pages/Main';
 import Studies from './pages/Studies';
 import Skills from './pages/Skills';
 import Experience from './pages/Experience';
+import Projects from './pages/Projects';
 import Hobbies from './pages/Hobbies';
 import About from './pages/About';
 
@@ -23,6 +24,7 @@ function App() {
           <Route path="studies" element={<Studies />} />
           <Route path="skills" element={<Skills />} />
           <Route path="experience" element={<Experience />} />
+          <Route path="projects" element={<Projects />} />
           <Route path="hobbies" element={<Hobbies />} />
           <Route path="about" element={<About />} />
         </Route>

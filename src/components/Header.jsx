@@ -7,7 +7,7 @@ function Header() {
   return (
     <header>
       <h2>{t('Daniel Gustavo Rodriguez Jimenez')}</h2>
-      <h4>{t('Software Engineer')}</h4>
+      <h4>{t('Full-Stack Software Engineer')}</h4>
       <LanguageSelector />
     </header>
   );

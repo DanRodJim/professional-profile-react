@@ -8,35 +8,54 @@ const resources = {
       "Studies": "Studies",
       "Skills": "Skills",
       "Experience": "Experience",
+      "Projects": "Projects",
       "Hobbies": "Hobbies",
       "About this page": "About this page",
-      
+
       "Daniel Gustavo Rodriguez Jimenez": "Daniel Gustavo Rodriguez Jimenez",
-      "Software Engineer": "Software Engineer",
-      
+      "Full-Stack Software Engineer": "Full-Stack Software Engineer",
+
       "Hello and welcome to my profile page!": "Hello and welcome to my profile page!",
-      "main_intro": "My name is Daniel Gustavo Rodriguez Jimenez, I'm a Software Engineer with 4 years of experience. I specialize in backend systems development, but I also have the knowledge and skills to work as a full-stack developer. I'm a huge technology and engineering enthusiast, and I often explore different topics that interest me, so I'm always learning new things. I'm the kind of person who isn't satisfied with the bare minimum when it comes to software development. I always try to implement different ideas and approaches to the various problems I encounter, striving to make the solution as polished and efficient as possible.",
-      
+      "main_intro": "My name is Daniel Gustavo Rodriguez Jimenez, and I'm a Full-Stack Software Engineer from Costa Rica with 4+ years of experience building scalable backend systems and web applications. I have designed backend services, authentication and authorization platforms, microservices, and high-performance APIs using Node.js, TypeScript, Python, PostgreSQL, Kafka, and AWS, and I have hands-on experience building modern web applications with Next.js and integrating AI capabilities through LLM APIs. I focus on maintainable architecture, system reliability, and end-to-end software development. I'm a huge technology enthusiast, I'm always learning new things, and I'm not satisfied with the bare minimum: I always strive to make the solution to every problem as polished and efficient as possible.",
+
       "This project was made using React, CSS and JavaScript.": "This project was made using React, CSS and JavaScript.",
       "I did this to show some of my skills as Software Engineer.": "I did this to show some of my skills as Software Engineer.",
       "If you want to know more about my work please contact me at my email: dgrj.tec@gmail.com": "If you want to know more about my work please contact me at my email: dgrj.tec@gmail.com",
       "Or check the links in the footer of this page.": "Or check the links in the footer of this page.",
-      
+
+      "Some of my responsibilities and achievements:": "Some of my responsibilities and achievements:",
+      "Tech Stack:": "Tech Stack:",
+
       "Senior Software Engineer - Wind River": "Senior Software Engineer - Wind River",
       "September 2020 - May 2024": "September 2020 - May 2024",
-      "Software Engineer member of the team in charge of the backend for an authentication and authorization system for a large-scale project.": "Software Engineer member of the team in charge of the backend for an authentication and authorization system for a large-scale project.",
-      "Some of my responsibilities and achievements:": "Some of my responsibilities and achievements:",
-      "Reviewed project specifications and designed technology solutions that met or exceeded performance expectations.": "Reviewed project specifications and designed technology solutions that met or exceeded performance expectations.",
-      "Optimization of code performance to improve user experience and system efficiency.": "Optimization of code performance to improve user experience and system efficiency.",
-      "Regularly reviewed peer code contributions, offering constructive feedback to improve overall product quality.": "Regularly reviewed peer code contributions, offering constructive feedback to improve overall product quality.",
-      "Worked with project manager, developers, quality assurance, and customers to resolve technical issues.": "Worked with project manager, developers, quality assurance, and customers to resolve technical issues.",
-      "Tech Stack:": "Tech Stack:",
-      
-      "Software Engineer Intern - GoLabs Tech": "Software Engineer Intern - GoLabs Tech",
+      "Designed and developed backend services for high-scale authentication and authorization systems, supporting secure access control across enterprise applications.": "Designed and developed backend services for high-scale authentication and authorization systems, supporting secure access control across enterprise applications.",
+      "Improved system performance by optimizing database queries and service logic, reducing response times and improving application efficiency.": "Improved system performance by optimizing database queries and service logic, reducing response times and improving application efficiency.",
+      "Implemented asynchronous communication using Kafka to improve system scalability, reliability, and fault tolerance.": "Implemented asynchronous communication using Kafka to improve system scalability, reliability, and fault tolerance.",
+      "Contributed to microservices architecture design, enhancing system maintainability and scalability.": "Contributed to microservices architecture design, enhancing system maintainability and scalability.",
+      "Improved observability across backend services by implementing structured logging and robust error handling, enabling more effective troubleshooting and improving system reliability.": "Improved observability across backend services by implementing structured logging and robust error handling, enabling more effective troubleshooting and improving system reliability.",
+      "Led code reviews to maintain code quality, enforce development best practices, and improve maintainability.": "Led code reviews to maintain code quality, enforce development best practices, and improve maintainability.",
+      "Collaborated with cross-functional teams to investigate and resolve complex technical issues across the software development lifecycle.": "Collaborated with cross-functional teams to investigate and resolve complex technical issues across the software development lifecycle.",
+
+      "Software Developer Intern - GoLabs Tech": "Software Developer Intern - GoLabs Tech",
       "January 2020 - February 2020": "January 2020 - February 2020",
-      "Three weeks of internship learning about the work environment and technologies like Ruby on Rails, Docker, and Git.": "Three weeks of internship learning about the work environment and technologies like Ruby on Rails, Docker, and Git.",
-      "Migration of a project from Ruby on Rails version 5 to Ruby on Rails version 6.": "Migration of a project from Ruby on Rails version 5 to Ruby on Rails version 6.",
+      "Migrated a production application from Ruby on Rails 5 to Rails 6 while maintaining system stability and compatibility.": "Migrated a production application from Ruby on Rails 5 to Rails 6 while maintaining system stability and compatibility.",
+      "Collaborated with engineering and QA teams to validate application functionality throughout the migration.": "Collaborated with engineering and QA teams to validate application functionality throughout the migration.",
       "This internship was part of the prize for winning a programming contest.": "This internship was part of the prize for winning a programming contest.",
+
+      "Software Developer (Part-time) - KeynaSoft": "Software Developer (Part-time) - KeynaSoft",
+      "September 2018 - November 2018": "September 2018 - November 2018",
+      "Developed custom Odoo ERP modules using Python and PostgreSQL.": "Developed custom Odoo ERP modules using Python and PostgreSQL.",
+      "Implemented new features to extend system functionality based on user requirements.": "Implemented new features to extend system functionality based on user requirements.",
+      "Conducted root-cause analysis to troubleshoot and resolve software defects and data inconsistencies.": "Conducted root-cause analysis to troubleshoot and resolve software defects and data inconsistencies.",
+
+      "Travel Planning Platform": "Travel Planning Platform",
+      "2025 - Present": "2025 - Present",
+      "Designed and developed a full-stack travel planning platform for managing trips, flights, accommodations, activities, expenses, and travel companions.": "Designed and developed a full-stack travel planning platform for managing trips, flights, accommodations, activities, expenses, and travel companions.",
+      "Built scalable REST APIs using FastAPI and PostgreSQL following clean architecture principles and structured data access patterns.": "Built scalable REST APIs using FastAPI and PostgreSQL following clean architecture principles and structured data access patterns.",
+      "Implemented JWT and OAuth 2.0 authentication with role-based access control and request validation.": "Implemented JWT and OAuth 2.0 authentication with role-based access control and request validation.",
+      "Integrated Groq and OpenRouter LLM APIs to generate itemized travel budget estimates based on user preferences, destinations, trip duration, and planned activities.": "Integrated Groq and OpenRouter LLM APIs to generate itemized travel budget estimates based on user preferences, destinations, trip duration, and planned activities.",
+      "Developed asynchronous background processing and comprehensive API documentation using OpenAPI/Swagger.": "Developed asynchronous background processing and comprehensive API documentation using OpenAPI/Swagger.",
+      "Implemented automated tests, structured logging, observability, and centralized error handling to improve system reliability and maintainability.": "Implemented automated tests, structured logging, observability, and centralized error handling to improve system reliability and maintainability.",
       
       "My Hobbies & Interests": "My Hobbies & Interests",
       "Travel": "Travel",
@@ -51,6 +70,8 @@ const resources = {
       "Hard Skills": "Hard Skills",
       "Soft Skills": "Soft Skills",
       "Level {{level}} out of 10": "Level {{level}} out of 10",
+      "LLM Integration": "LLM Integration",
+      "Microservices": "Microservices",
       "These are my hard skills and the level of mastery I have in them:": "These are my hard skills and the level of mastery I have in them:",
       "These are some attributes that define me as a worker and as a person:": "These are some attributes that define me as a worker and as a person:",
       
@@ -80,35 +101,54 @@ const resources = {
       "Studies": "Estudios",
       "Skills": "Habilidades",
       "Experience": "Experiencia",
+      "Projects": "Proyectos",
       "Hobbies": "Pasatiempos",
       "About this page": "Sobre esta página",
-      
+
       "Daniel Gustavo Rodriguez Jimenez": "Daniel Gustavo Rodríguez Jiménez",
-      "Software Engineer": "Ingeniero de Software",
-      
+      "Full-Stack Software Engineer": "Ingeniero de Software Full-Stack",
+
       "Hello and welcome to my profile page!": "¡Hola y bienvenido a mi página de perfil!",
-      "main_intro": "Me llamo Daniel Gustavo Rodríguez Jiménez y soy Ingeniero de Software con 4 años de experiencia. Me especializo en desarrollo de sistemas backend, pero también cuento con los conocimientos y habilidades para trabajar como desarrollador full-stack. Soy un gran entusiasta de la tecnología y la ingeniería, y suelo explorar diferentes temas que me interesan, por lo que siempre estoy aprendiendo cosas nuevas. Soy de los que no se conforman con lo mínimo en cuanto al desarrollo de software. Siempre intento implementar diferentes ideas y enfoques a los diversos problemas que encuentro, buscando que la solución sea lo más pulida y eficiente posible.",
-      
+      "main_intro": "Me llamo Daniel Gustavo Rodríguez Jiménez y soy Ingeniero de Software Full-Stack de Costa Rica con más de 4 años de experiencia construyendo sistemas backend escalables y aplicaciones web. He diseñado servicios backend, plataformas de autenticación y autorización, microservicios y APIs de alto rendimiento con Node.js, TypeScript, Python, PostgreSQL, Kafka y AWS, y tengo experiencia práctica creando aplicaciones web modernas con Next.js e integrando capacidades de IA mediante APIs de LLM. Me enfoco en una arquitectura mantenible, en la confiabilidad de los sistemas y en el desarrollo de software de principio a fin. Soy un gran entusiasta de la tecnología, siempre estoy aprendiendo cosas nuevas y no me conformo con lo mínimo: siempre busco que la solución a cada problema sea lo más pulida y eficiente posible.",
+
       "This project was made using React, CSS and JavaScript.": "Este proyecto fue creado usando React, CSS y JavaScript.",
       "I did this to show some of my skills as Software Engineer.": "Hice esto para mostrar algunas de mis habilidades como Ingeniero de Software.",
       "If you want to know more about my work please contact me at my email: dgrj.tec@gmail.com": "Si quieres saber más sobre mi trabajo ponte en contacto conmigo a mi correo electrónico: dgrj.tec@gmail.com",
       "Or check the links in the footer of this page.": "O consulta los enlaces en el pie de página de esta web.",
-      
+
+      "Some of my responsibilities and achievements:": "Algunas de mis responsabilidades y logros:",
+      "Tech Stack:": "Tecnologías:",
+
       "Senior Software Engineer - Wind River": "Ingeniero de Software Senior - Wind River",
       "September 2020 - May 2024": "Setiembre 2020 - Mayo 2024",
-      "Software Engineer member of the team in charge of the backend for an authentication and authorization system for a large-scale project.": "Ingeniero de Software miembro del equipo a cargo del backend para el sistema de autorización y autenticación de un proyecto de gran escala.",
-      "Some of my responsibilities and achievements:": "Algunas de mis responsabilidades y logros:",
-      "Reviewed project specifications and designed technology solutions that met or exceeded performance expectations.": "Revisar las especificaciones del proyecto y diseñar soluciones tecnológicas que alcancen o excedan las expectativas de desempeño.",
-      "Optimization of code performance to improve user experience and system efficiency.": "Optimización del desempeño del código para mejorar la experiencia del usuario y la eficiencia del sistema.",
-      "Regularly reviewed peer code contributions, offering constructive feedback to improve overall product quality.": "Revisar regularmente contribuciones de código de mis compañeros de equipo, ofreciendo retroalimentación constructiva para mejorar la calidad general del producto.",
-      "Worked with project manager, developers, quality assurance, and customers to resolve technical issues.": "Trabajar junto al gerente de proyecto, desarrolladores, control de calidad y los clientes para resolver problemas técnicos.",
-      "Tech Stack:": "Tecnologías:",
-      
-      "Software Engineer Intern - GoLabs Tech": "Pasantía como Ingeniero de Software - GoLabs Tech",
+      "Designed and developed backend services for high-scale authentication and authorization systems, supporting secure access control across enterprise applications.": "Diseñé y desarrollé servicios backend para sistemas de autenticación y autorización de gran escala, dando soporte al control de acceso seguro en aplicaciones empresariales.",
+      "Improved system performance by optimizing database queries and service logic, reducing response times and improving application efficiency.": "Mejoré el rendimiento del sistema optimizando consultas a la base de datos y la lógica de los servicios, reduciendo los tiempos de respuesta y aumentando la eficiencia de la aplicación.",
+      "Implemented asynchronous communication using Kafka to improve system scalability, reliability, and fault tolerance.": "Implementé comunicación asíncrona con Kafka para mejorar la escalabilidad, la confiabilidad y la tolerancia a fallos del sistema.",
+      "Contributed to microservices architecture design, enhancing system maintainability and scalability.": "Contribuí al diseño de la arquitectura de microservicios, mejorando la mantenibilidad y la escalabilidad del sistema.",
+      "Improved observability across backend services by implementing structured logging and robust error handling, enabling more effective troubleshooting and improving system reliability.": "Mejoré la observabilidad de los servicios backend implementando logging estructurado y un manejo de errores robusto, lo que facilitó la resolución de problemas y mejoró la confiabilidad del sistema.",
+      "Led code reviews to maintain code quality, enforce development best practices, and improve maintainability.": "Lideré revisiones de código para mantener la calidad, aplicar buenas prácticas de desarrollo y mejorar la mantenibilidad.",
+      "Collaborated with cross-functional teams to investigate and resolve complex technical issues across the software development lifecycle.": "Colaboré con equipos multidisciplinarios para investigar y resolver problemas técnicos complejos a lo largo del ciclo de vida del desarrollo de software.",
+
+      "Software Developer Intern - GoLabs Tech": "Pasante de Desarrollo de Software - GoLabs Tech",
       "January 2020 - February 2020": "Enero 2020 - Febrero 2020",
-      "Three weeks of internship learning about the work environment and technologies like Ruby on Rails, Docker, and Git.": "Pasantía de tres semanas donde aprendí sobre el ambiente laboral y tecnologías como Ruby on Rails, Docker y Git.",
-      "Migration of a project from Ruby on Rails version 5 to Ruby on Rails version 6.": "Migración de un proyecto de Ruby on Rails versión 5 a Ruby on Rails versión 6.",
-      "This internship was part of the prize for winning a programming contest.": "Esta pasantía forma parte del premio por haber ganado un torneo de programación.",
+      "Migrated a production application from Ruby on Rails 5 to Rails 6 while maintaining system stability and compatibility.": "Migré una aplicación en producción de Ruby on Rails 5 a Rails 6, manteniendo la estabilidad y la compatibilidad del sistema.",
+      "Collaborated with engineering and QA teams to validate application functionality throughout the migration.": "Colaboré con los equipos de ingeniería y QA para validar el funcionamiento de la aplicación durante toda la migración.",
+      "This internship was part of the prize for winning a programming contest.": "Esta pasantía formó parte del premio por haber ganado un torneo de programación.",
+
+      "Software Developer (Part-time) - KeynaSoft": "Desarrollador de Software (medio tiempo) - KeynaSoft",
+      "September 2018 - November 2018": "Setiembre 2018 - Noviembre 2018",
+      "Developed custom Odoo ERP modules using Python and PostgreSQL.": "Desarrollé módulos personalizados para el ERP Odoo usando Python y PostgreSQL.",
+      "Implemented new features to extend system functionality based on user requirements.": "Implementé nuevas funcionalidades para ampliar el sistema según los requerimientos de los usuarios.",
+      "Conducted root-cause analysis to troubleshoot and resolve software defects and data inconsistencies.": "Realicé análisis de causa raíz para diagnosticar y resolver defectos de software e inconsistencias de datos.",
+
+      "Travel Planning Platform": "Plataforma de Planificación de Viajes",
+      "2025 - Present": "2025 - Actualidad",
+      "Designed and developed a full-stack travel planning platform for managing trips, flights, accommodations, activities, expenses, and travel companions.": "Diseñé y desarrollé una plataforma full-stack de planificación de viajes para gestionar viajes, vuelos, alojamientos, actividades, gastos y acompañantes.",
+      "Built scalable REST APIs using FastAPI and PostgreSQL following clean architecture principles and structured data access patterns.": "Construí APIs REST escalables con FastAPI y PostgreSQL siguiendo principios de arquitectura limpia y patrones estructurados de acceso a datos.",
+      "Implemented JWT and OAuth 2.0 authentication with role-based access control and request validation.": "Implementé autenticación con JWT y OAuth 2.0, con control de acceso basado en roles y validación de solicitudes.",
+      "Integrated Groq and OpenRouter LLM APIs to generate itemized travel budget estimates based on user preferences, destinations, trip duration, and planned activities.": "Integré las APIs de LLM de Groq y OpenRouter para generar presupuestos de viaje detallados según las preferencias del usuario, los destinos, la duración del viaje y las actividades planificadas.",
+      "Developed asynchronous background processing and comprehensive API documentation using OpenAPI/Swagger.": "Desarrollé procesamiento asíncrono en segundo plano y documentación completa de la API con OpenAPI/Swagger.",
+      "Implemented automated tests, structured logging, observability, and centralized error handling to improve system reliability and maintainability.": "Implementé pruebas automatizadas, logging estructurado, observabilidad y manejo centralizado de errores para mejorar la confiabilidad y la mantenibilidad del sistema.",
       
       "My Hobbies & Interests": "Mis Pasatiempos e Intereses",
       "Travel": "Viajar",
@@ -123,6 +163,8 @@ const resources = {
       "Hard Skills": "Habilidades Técnicas",
       "Soft Skills": "Habilidades Blandas",
       "Level {{level}} out of 10": "Nivel {{level}} de 10",
+      "LLM Integration": "Integración de LLM",
+      "Microservices": "Microservicios",
       "These are my hard skills and the level of mastery I have in them:": "Estas son mis habilidades técnicas y el nivel de dominio que tengo en ellas:",
       "These are some attributes that define me as a worker and as a person:": "Estos son algunos atributos que me definen como trabajador y como persona:",
       

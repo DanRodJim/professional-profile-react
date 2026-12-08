@@ -67,6 +67,15 @@ function Nav() {
           </NavLink>
         </li>
         <li>
+          <NavLink
+            to="/projects"
+            onClick={closeMenu}
+            className={({ isActive }) => isActive ? 'active' : ''}
+          >
+            {t('Projects')}
+          </NavLink>
+        </li>
+        <li>
           <NavLink 
             to="/hobbies" 
             onClick={closeMenu}

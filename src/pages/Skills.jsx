@@ -18,14 +18,25 @@ function Skills() {
     { name: 'TypeScript', level: 8 },
     { name: 'JavaScript', level: 8 },
     { name: 'PostgreSQL', level: 8 },
+    { name: 'SQL', level: 8 },
+    { name: 'REST APIs', level: 8 },
+    { name: 'JWT', level: 8 },
     { name: 'Git', level: 7 },
     { name: 'PrismaORM', level: 7 },
-    { name: 'FastApi', level: 6 },
-    { name: 'Django', level: 5 },
-    { name: 'SQLAlchemy', level: 5 },
+    { name: 'FastApi', level: 7 },
+    { name: 'SQLAlchemy', level: 7 },
+    { name: 'Pydantic', level: 7 },
+    { name: 'RBAC', level: 7 },
+    { name: 'Postman', level: 7 },
+    { name: 'Scrum', level: 7 },
+    { name: 'LLM Integration', level: 6 },
+    { name: 'Claude Code', level: 6 },
+    { name: 'Pytest', level: 6 },
     { name: 'MongoDB', level: 5 },
     { name: 'Amazon Web Services', level: 5 },
     { name: 'Docker', level: 5 },
+    { name: 'Kafka', level: 5 },
+    { name: 'Microservices', level: 5 },
     { name: 'HTML', level: 4 },
     { name: 'React', level: 3 },
     { name: 'Next.js', level: 3 },
@@ -33,8 +44,11 @@ function Skills() {
     { name: 'Pandas', level: 3 },
     { name: 'CSS', level: 3 },
     { name: 'C++', level: 3 },
+    { name: 'Django', level: 3 },
     { name: 'Java', level: 2 },
-    { name: 'C#', level: 2 }
+    { name: 'C#', level: 2 },
+    { name: 'Go', level: 1 },
+    { name: 'Jenkins', level: 1 }
   ];
 
   const softSkills = [
@@ -105,14 +119,14 @@ function Skills() {
           <ul className="skills-list">
             {hardSkills.map((skill) => (
               <li key={skill.name}>
-                <span className="skill-name">{skill.name}</span>
+                <span className="skill-name">{t(skill.name)}</span>
                 <span
                   className="stars"
                   data-level={skill.level}
                   role="img"
                   aria-label={t('Level {{level}} out of 10', { level: skill.level })}
                 >
-                  <span className="stars-tooltip">{skill.name} {skill.level}/10</span>
+                  <span className="stars-tooltip">{t(skill.name)} {skill.level}/10</span>
                 </span>
               </li>
             ))}
