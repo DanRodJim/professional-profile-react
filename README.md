@@ -1,5 +1,7 @@
 # Professional Profile
 
+[![CI](https://github.com/DanRodJim/professional-profile-react/actions/workflows/ci.yml/badge.svg)](https://github.com/DanRodJim/professional-profile-react/actions/workflows/ci.yml)
+
 Personal portfolio of **Daniel Gustavo Rodríguez Jiménez**, Full-Stack Software Engineer from Costa Rica.
 I'm a versatile and adaptable engineer, always evolving and looking for new challenges. This site shows a bit about me: my studies, skills, experience, projects, hobbies and how to contact me.
 
@@ -51,6 +53,7 @@ src/
   assets/images/        Images imported by the pages
   assets/cv/            CV PDF offered for download
 vercel.json             Rewrites every path to index.html so deep links work
+.github/workflows/      CI: lint and build on every push to main and on pull requests
 ```
 
 ## Editing content
