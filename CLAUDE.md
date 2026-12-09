@@ -13,9 +13,11 @@ npm run dev       # Vite dev server
 npm run build     # production build to dist/
 npm run preview   # serve the built dist/
 npm run lint      # ESLint (flat config in eslint.config.js)
+npm run test:e2e  # Playwright tests in e2e/ (builds, serves on :4173, desktop + mobile Chromium)
+npx playwright test -g "skills" --project desktop   # run a subset
 ```
 
-There is no test framework configured.
+The e2e tests (`e2e/site.spec.js`) check every page in English and Spanish (heading, tab title, active nav link, no horizontal scroll) and fail on any browser console error; Vercel Analytics' `/_vercel/insights/*` script is stubbed since it only exists on Vercel. They assert visible text, so update them when page content or translations change. CI (`.github/workflows/ci.yml`) runs lint, build and these tests on every push to `main` and on pull requests.
 
 ## Architecture
 

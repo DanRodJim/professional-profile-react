@@ -26,7 +26,7 @@ I'm a versatile and adaptable engineer, always evolving and looking for new chal
 
 ## Getting started
 
-Requires [Node.js](https://nodejs.org/) (a version supported by Vite).
+Requires [Node.js](https://nodejs.org/) (a version supported by Vite). Before the first test run, install the test browser with `npx playwright install chromium`.
 
 ```bash
 npm install
@@ -34,6 +34,7 @@ npm run dev       # development server
 npm run build     # production build to dist/
 npm run preview   # serve the production build locally
 npm run lint      # ESLint
+npm run test:e2e  # Playwright end-to-end tests (builds and serves the site itself)
 ```
 
 ## Project structure
@@ -52,8 +53,10 @@ src/
   styles/               Global CSS files
   assets/images/        Images imported by the pages
   assets/cv/            CV PDF offered for download
+e2e/                    Playwright end-to-end tests
 vercel.json             Rewrites every path to index.html so deep links work
-.github/workflows/      CI: lint and build on every push to main and on pull requests
+.github/workflows/      CI: lint, build and end-to-end tests on every push to main
+                        and on pull requests
 ```
 
 ## Editing content
