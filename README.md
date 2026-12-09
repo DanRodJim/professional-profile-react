@@ -10,9 +10,9 @@ I'm a versatile and adaptable engineer, always evolving and looking for new chal
 - **Bilingual (English / Spanish).** Picks the visitor's browser language on the first visit, remembers an explicit choice, and keeps `<html lang>` in sync.
 - **Pages:** Home (hero, highlights and an about-me section), Studies, Skills, Experience, Projects, Hobbies, Contact and a 404 page for unknown routes.
 - **Downloadable CV** from the Home and Contact pages.
-- **Accessible components:** keyboard-friendly skill tabs (WAI-ARIA tabs pattern), clickable certification cards, and a hobbies carousel with keyboard arrows, swipe, autoplay and accessible dots.
+- **Accessible components:** keyboard-friendly skill tabs (WAI-ARIA tabs pattern), clickable certification cards, a hobbies carousel with keyboard arrows, swipe, autoplay and accessible dots, and respect for the visitor's "reduce motion" setting (no autoplay or animations).
 - **Lightweight:** inline SVG icons (no icon font), WebP images, no UI framework.
-- **Ready to share:** SEO description, Open Graph and Twitter card tags with a preview image, plus favicons for browsers and iOS.
+- **Ready to share:** a translated title for each page, SEO description, Open Graph and Twitter card tags with a preview image, `robots.txt` and `sitemap.xml`, plus favicons for browsers and iOS.
 
 ## Tech stack
 
@@ -37,13 +37,15 @@ npm run lint      # ESLint
 ## Project structure
 
 ```
-public/                 Static files served as-is (favicons, social preview image)
+public/                 Static files served as-is (favicons, social preview image,
+                        robots.txt, sitemap.xml)
 src/
   main.jsx              Entry point (React root, i18n, Vercel Analytics)
   App.jsx               Routes and global stylesheet imports
   i18n.js               All English and Spanish translations + language detection
   components/           Layout, Header, Nav, Footer, LanguageSelector, Slider,
-                        CvLink, TechChips, Icons
+                        PageTitle, CvLink, TechChips, Icons
+  hooks/                Custom hooks (usePrefersReducedMotion)
   pages/                One component per route
   styles/               Global CSS files
   assets/images/        Images imported by the pages
@@ -58,7 +60,7 @@ vercel.json             Rewrites every path to index.html so deep links work
 - **Certifications:** edit the `certifications` array in `src/pages/Studies.jsx` (title, platform, optional date and credential URL).
 - **Skills:** edit `skillGroups` (category, name and level: 3 = Advanced, 2 = Intermediate, 1 = Basic) or `softSkills` in `src/pages/Skills.jsx`.
 - **CV download:** put the PDF in `src/assets/cv/` as `cv.pdf` (or `cv-en.pdf` / `cv-es.pdf` per language). The "Download CV" buttons on Home and Contact only appear when a file is there.
-- **New page:** create it in `src/pages/`, add a `<Route>` in `src/App.jsx` before the catch-all `*` route, and add it to the `LINKS` list in `src/components/Nav.jsx`.
+- **New page:** create it in `src/pages/`, add a `<Route>` in `src/App.jsx` before the catch-all `*` route, add it to the `LINKS` list in `src/components/Nav.jsx`, render `<PageTitle page="..." />` in it, and add its URL to `public/sitemap.xml`.
 - **Icons:** add a component to `src/components/Icons.jsx`; icons are sized with `font-size`.
 
 ## Credits

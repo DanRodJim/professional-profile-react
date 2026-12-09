@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 import { ChevronLeftIcon, ChevronRightIcon } from './Icons';
+import usePrefersReducedMotion from '../hooks/usePrefersReducedMotion';
 
 const AUTOPLAY_MS = 5000;
 const SWIPE_THRESHOLD = 50;
@@ -10,6 +11,7 @@ function Slider({ slides }) {
   const [currentSlide, setCurrentSlide] = useState(0);
   const [paused, setPaused] = useState(false);
   const touchStartX = useRef(null);
+  const reducedMotion = usePrefersReducedMotion();
   const count = slides.length;
 
   const nextSlide = () => setCurrentSlide((prev) => (prev + 1) % count);
@@ -17,13 +19,14 @@ function Slider({ slides }) {
 
   // Autoplay: the timer restarts whenever the slide changes, so any manual
   // navigation (buttons, dots, keys, swipe) resets the 5s countdown.
+  // No autoplay for visitors who prefer reduced motion.
   useEffect(() => {
-    if (paused || count < 2) return;
+    if (paused || reducedMotion || count < 2) return;
     const id = setTimeout(() => {
       setCurrentSlide((prev) => (prev + 1) % count);
     }, AUTOPLAY_MS);
     return () => clearTimeout(id);
-  }, [currentSlide, paused, count]);
+  }, [currentSlide, paused, reducedMotion, count]);
 
   useEffect(() => {
     const handleKeyDown = (e) => {
