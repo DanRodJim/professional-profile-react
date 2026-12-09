@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import CvLink from '../components/CvLink';
 import { EnvelopeIcon, GitHubIcon, LinkedInIcon } from '../components/Icons';
+import PageTitle from '../components/PageTitle';
 
 const EMAIL = 'dgrj.tec@gmail.com';
 const REPO_URL = 'https://github.com/DanRodJim/professional-profile-react';
@@ -22,6 +23,7 @@ function Contact() {
 
   return (
     <>
+      <PageTitle page="Contact" />
       <section className="content-main contact">
         <h2>{t("Let's talk")}</h2>
         <p>{t('contact_intro')}</p>

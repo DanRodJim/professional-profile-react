@@ -3,6 +3,7 @@ import windriverLogo from '../assets/images/windriver-logo.jpg';
 import golabsLogo from '../assets/images/golabs-logo.jpg';
 import TechChips from '../components/TechChips';
 import { BriefcaseIcon } from '../components/Icons';
+import PageTitle from '../components/PageTitle';
 
 const experiences = [
   {
@@ -50,6 +51,7 @@ function Experience() {
 
   return (
     <>
+      <PageTitle page="Experience" />
       {experiences.map((job) => (
         <article className="content-main job" key={job.title}>
           <div className="job-header">

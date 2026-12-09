@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import CvLink from '../components/CvLink';
 import { ArrowRightIcon, LocationIcon } from '../components/Icons';
 import profilePic from '../assets/images/profile_picture.jpg';
+import PageTitle from '../components/PageTitle';
 
 const highlights = [
   { value: '4+ years', label: 'of professional experience' },
@@ -15,6 +16,7 @@ function Main() {
 
   return (
     <div className="home">
+      <PageTitle />
       <section className="content-main hero">
         <img
           src={profilePic}

@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { ArrowLeftIcon } from '../components/Icons';
+import PageTitle from '../components/PageTitle';
 
 function NotFound() {
   const { t } = useTranslation();
@@ -9,7 +10,7 @@ function NotFound() {
     <div className="content-main not-found">
       {/* React 19 hoists these into <head>. Vercel answers 200 for every path
           (SPA rewrite), so noindex keeps unknown URLs out of search results. */}
-      <title>{`${t('Page not found')} | Daniel Rodríguez`}</title>
+      <PageTitle page="Page not found" />
       <meta name="robots" content="noindex" />
 
       <p className="not-found-code" aria-hidden="true">404</p>

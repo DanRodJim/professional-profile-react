@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next';
 import { AwardIcon, ExternalLinkIcon, GraduationIcon } from '../components/Icons';
+import PageTitle from '../components/PageTitle';
 
 const certifications = [
   {
@@ -61,6 +62,7 @@ function Studies() {
 
   return (
     <>
+      <PageTitle page="Studies" />
       <section className="content-main education">
         <h2>{t('Education')}</h2>
         <div className="degree">

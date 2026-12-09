@@ -5,6 +5,7 @@ import travelImg from '../assets/images/travel.webp';
 import soccerImg from '../assets/images/soccer.webp';
 import gamingImg from '../assets/images/videogames.webp';
 import animeImg from '../assets/images/animemanga.webp';
+import PageTitle from '../components/PageTitle';
 
 function Hobbies() {
   const { t } = useTranslation();
@@ -34,6 +35,7 @@ function Hobbies() {
   
   return (
     <div className="content-main">
+      <PageTitle page="Hobbies" />
       <h2>{t('My Hobbies & Interests')}</h2>
       <Slider slides={hobbiesSlides} />
     </div>

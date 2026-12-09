@@ -1,5 +1,6 @@
 import { useState, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
+import PageTitle from '../components/PageTitle';
 
 const TABS = [
   { id: 'hard', label: 'Hard Skills' },
@@ -34,7 +35,7 @@ const skillGroups = [
       { name: 'Node.js', level: 3 },
       { name: 'Express', level: 3 },
       { name: 'REST APIs', level: 3 },
-      { name: 'FastApi', level: 3 },
+      { name: 'FastAPI', level: 3 },
       { name: 'Pydantic', level: 3 },
       { name: 'Django', level: 1 },
       { name: 'GraphQL', level: 1 }
@@ -44,7 +45,7 @@ const skillGroups = [
     category: 'Databases',
     skills: [
       { name: 'PostgreSQL', level: 3 },
-      { name: 'PrismaORM', level: 3 },
+      { name: 'Prisma', level: 3 },
       { name: 'SQLAlchemy', level: 3 },
       { name: 'MongoDB', level: 2 }
     ]
@@ -149,6 +150,7 @@ function Skills() {
 
   return (
     <div className="tabs">
+      <PageTitle page="Skills" />
       <div className="tab-buttons" role="tablist" onKeyDown={handleTabKeyDown}>
         {TABS.map((tab) => {
           const selected = activeTab === tab.id;

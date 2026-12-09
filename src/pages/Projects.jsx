@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import { ExternalLinkIcon } from '../components/Icons';
 import TechChips from '../components/TechChips';
+import PageTitle from '../components/PageTitle';
 
 const projects = [
   {
@@ -24,6 +25,7 @@ function Projects() {
 
   return (
     <>
+      <PageTitle page="Projects" />
       {projects.map((project) => (
         <div className="content-main" key={project.title}>
           <h2>{t(project.title)}</h2>
