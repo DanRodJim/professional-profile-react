@@ -80,5 +80,72 @@
 }
 
 .project-links {
-    margin-top: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 14px;
+}
+
+/* Project cards: thumbnail beside the title and buttons; on phones title, image, buttons */
+.project-header {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    grid-template-rows: 1fr auto auto 1fr;
+    grid-template-areas:
+        "thumb ."
+        "thumb title"
+        "thumb links"
+        "thumb .";
+    column-gap: 24px;
+    margin-bottom: 12px;
+}
+
+.project-title {
+    grid-area: title;
+}
+
+#content .project-title h3 {
+    margin-bottom: 0;
+}
+
+.project-thumb {
+    grid-area: thumb;
+    display: block;
+    overflow: hidden;
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    border-radius: 8px;
+    transition: border-color 200ms ease;
+}
+
+.project-thumb:hover {
+    border-color: rgb(37, 99, 235);
+}
+
+.project-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    object-position: top;
+}
+
+.project-header .project-links {
+    grid-area: links;
+}
+
+@media (max-width: 768px) {
+    .project-header {
+        grid-template-columns: 1fr;
+        grid-template-rows: none;
+        grid-template-areas:
+            "title"
+            "thumb"
+            "links";
+        row-gap: 14px;
+    }
+
+    .project-image {
+        aspect-ratio: 2 / 1;
+    }
 }

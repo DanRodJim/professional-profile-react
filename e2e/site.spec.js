@@ -159,11 +159,25 @@ test.describe('content', () => {
     }
   });
 
-  test('projects: "Visit site" opens the project in a new tab', async ({ page }) => {
+  test('projects: screenshots, site and code links', async ({ page }) => {
     await page.goto('/projects');
-    const link = page.getByRole('link', { name: 'Visit site' });
-    await expect(link).toHaveAttribute('href', 'https://www.tabibitotravel.com');
-    await expect(link).toHaveAttribute('target', '_blank');
+    await expect(page.locator('.project')).toHaveCount(2);
+
+    const images = page.locator('.project-image');
+    await expect(images).toHaveCount(2);
+    for (const image of await images.all()) {
+      await image.scrollIntoViewIfNeeded(); // the second one is lazy-loaded
+      await expect(image).toHaveJSProperty('complete', true);
+      expect(await image.evaluate((img) => img.naturalWidth)).toBeGreaterThan(0);
+    }
+
+    const site = page.getByRole('link', { name: 'Visit site' });
+    await expect(site).toHaveAttribute('href', 'https://www.tabibitotravel.com');
+    await expect(site).toHaveAttribute('target', '_blank');
+
+    const code = page.getByRole('link', { name: 'View code' });
+    await expect(code).toHaveAttribute('href', 'https://github.com/DanRodJim/professional-profile-react');
+    await expect(code).toHaveAttribute('target', '_blank');
   });
 
   test('contact: channels and a downloadable CV', async ({ page, request }) => {

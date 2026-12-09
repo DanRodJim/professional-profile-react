@@ -62,7 +62,7 @@ vercel.json             Rewrites every path to index.html so deep links work
 ## Editing content
 
 - **Text:** every visible string goes through `t('...')` and must exist under both `en` and `es` in `src/i18n.js`, with the same key.
-- **Experience and projects:** add an entry to the data array at the top of `src/pages/Experience.jsx` or `src/pages/Projects.jsx`. `stack` is a comma-separated list shown as tags; a project with a `url` gets a "Visit site" button.
+- **Experience and projects:** add an entry to the data array at the top of `src/pages/Experience.jsx` or `src/pages/Projects.jsx`. `stack` is a comma-separated list shown as tags. In projects, `url` adds a "Visit site" button, `repo` a "View code" button, and `image`/`srcSet` a screenshot (900px and 640px WebP in `src/assets/images/`).
 - **Certifications:** edit the `certifications` array in `src/pages/Studies.jsx` (title, platform, optional date and credential URL).
 - **Skills:** edit `skillGroups` (category, name and level: 3 = Advanced, 2 = Intermediate, 1 = Basic) or `softSkills` in `src/pages/Skills.jsx`.
 - **CV download:** put the PDF in `src/assets/cv/` as `cv.pdf` (or `cv-en.pdf` / `cv-es.pdf` per language). The "Download CV" buttons on Home and Contact only appear when a file is there.
