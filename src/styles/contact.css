@@ -1,0 +1,80 @@
+/* Contact page */
+.contact-channels {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 14px;
+    margin: 22px 0 0;
+}
+
+.contact-channel {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    height: 100%;
+    padding: 16px;
+    border-radius: 8px;
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    background-color: rgb(17, 24, 39);
+    color: rgb(229, 231, 235);
+    transition: border-color 200ms ease, transform 200ms ease;
+}
+
+.contact-channel:hover {
+    border-color: rgb(37, 99, 235);
+    color: rgb(229, 231, 235);
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+
+.contact-channel:focus-visible {
+    outline: 2px solid rgb(96, 165, 250);
+    outline-offset: 2px;
+}
+
+.contact-channel-icon {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: rgba(37, 99, 235, 0.15);
+    color: rgb(96, 165, 250);
+    font-size: 1.3rem;
+}
+
+.contact-channel-text {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.contact-channel-label {
+    color: rgb(148, 163, 184);
+    font-size: 0.85rem;
+}
+
+.contact-channel-value {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-weight: 500;
+}
+
+.contact-cv {
+    margin-top: 22px;
+}
+
+/* CvLink renders nothing while there is no CV file */
+.contact-cv:empty {
+    display: none;
+}
+
+#content .site-credits {
+    /* auto side margins: the generic #content p rule resets margins to 0 */
+    margin: 4px auto 0;
+    text-align: center;
+    color: rgb(148, 163, 184);
+    font-size: 0.9rem;
+}

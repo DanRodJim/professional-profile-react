@@ -4,27 +4,41 @@ import { initReactI18next } from 'react-i18next';
 const resources = {
   en: {
     translation: {
-      "Main": "Main",
+      "Home": "Home",
       "Studies": "Studies",
       "Skills": "Skills",
       "Experience": "Experience",
       "Projects": "Projects",
       "Hobbies": "Hobbies",
-      "About this page": "About this page",
+      "Contact": "Contact",
       "Language": "Language",
 
       "Daniel Gustavo Rodriguez Jimenez": "Daniel Gustavo Rodríguez Jiménez",
       "Full-Stack Software Engineer": "Full-Stack Software Engineer",
-
-      "Hello and welcome to my profile page!": "Hello and welcome to my profile page!",
-      "main_intro": "My name is Daniel Gustavo Rodriguez Jimenez, and I'm a Full-Stack Software Engineer from Costa Rica with 4+ years of experience building scalable backend systems and web applications. I have designed backend services, authentication and authorization platforms, microservices, and high-performance APIs using Node.js, TypeScript, Python, PostgreSQL, Kafka, and AWS, and I have hands-on experience building modern web applications with Next.js and integrating AI capabilities through LLM APIs. I focus on maintainable architecture, system reliability, and end-to-end software development. I'm a huge technology enthusiast, I'm always learning new things, and I'm not satisfied with the bare minimum: I always strive to make the solution to every problem as polished and efficient as possible.",
-
-      "This project was made using React, CSS and JavaScript.": "This project was made using React, CSS and JavaScript.",
-      "I did this to show some of my skills as Software Engineer.": "I did this to show some of my skills as Software Engineer.",
-      "If you want to know more about my work please contact me at my email: dgrj.tec@gmail.com": "If you want to know more about my work please contact me at my email: dgrj.tec@gmail.com",
-      "Or check the links in the footer of this page.": "Or check the links in the footer of this page.",
-
       "Some of my responsibilities and achievements:": "Some of my responsibilities and achievements:",
+
+      "Hi, I'm": "Hi, I'm",
+      "hero_tagline": "I build scalable backend systems and web applications, from authentication platforms to AI-powered products.",
+      "View projects": "View projects",
+      "Contact me": "Contact me",
+      "Download CV": "Download CV",
+      "4+ years": "4+ years",
+      "of professional experience": "of professional experience",
+      "Backend focus": "Backend focus",
+      "Authentication, APIs and microservices": "Authentication, APIs and microservices",
+      "Full-stack and AI": "Full-stack and AI",
+      "Next.js apps and LLM integration": "Next.js apps and LLM integration",
+      "About me": "About me",
+      "about_1": "I'm a Full-Stack Software Engineer from Costa Rica with 4+ years of experience building scalable backend systems and web applications.",
+      "about_2": "I have designed backend services, authentication and authorization platforms, microservices, and high-performance APIs using Node.js, TypeScript, Python, PostgreSQL, Kafka, and AWS. I also have hands-on experience building modern web applications with Next.js and integrating AI capabilities through LLM APIs.",
+      "about_3": "I focus on maintainable architecture, system reliability, and end-to-end software development. I'm a huge technology enthusiast, always learning new things, and I'm not satisfied with the bare minimum: I always strive to make every solution as polished and efficient as possible.",
+
+      "Let's talk": "Let's talk",
+      "contact_intro": "I'm open to new opportunities and collaborations. The best way to reach me is by email, and you can also find me on LinkedIn and GitHub.",
+      "Email": "Email",
+      "This portfolio was built with React, Vite and hand-written CSS.": "This portfolio was built with React, Vite and hand-written CSS.",
+      "View the source code on GitHub": "View the source code on GitHub",
+
       "Tech Stack:": "Tech Stack:",
 
       "Senior Software Engineer - Wind River": "Senior Software Engineer - Wind River",
@@ -88,8 +102,8 @@ const resources = {
       "Teamwork and Collaboration": "Teamwork and Collaboration",
       "Focused on solutions": "Focused on solutions",
       "Attention to detail": "Attention to detail",
-      
       "University": "University",
+      
       "university_description": "I graduated from the Costa Rica Institute of Technology with a Bachelor's degree in Computer Engineering. I must say that my time at university was very important because of the amount I learned, not only about my field of study but also about aspects of life and even about myself. During my university years, I had many experiences, both good and bad; I faced setbacks and made mistakes from which I had to learn and overcome. Beyond my talent, I also had to demonstrate a strong attitude and great effort to earn my degree, and now I can proudly say that I succeeded and overcame a huge challenge that is now the cornerstone of my professional career.",
       "Certifications": "Certifications",
 
@@ -102,27 +116,41 @@ const resources = {
   es: {
     translation: {
       
-      "Main": "Inicio",
+      "Home": "Inicio",
       "Studies": "Estudios",
       "Skills": "Habilidades",
       "Experience": "Experiencia",
       "Projects": "Proyectos",
       "Hobbies": "Pasatiempos",
-      "About this page": "Sobre esta página",
+      "Contact": "Contacto",
       "Language": "Idioma",
 
       "Daniel Gustavo Rodriguez Jimenez": "Daniel Gustavo Rodríguez Jiménez",
       "Full-Stack Software Engineer": "Ingeniero de Software Full-Stack",
-
-      "Hello and welcome to my profile page!": "¡Hola y bienvenido a mi página de perfil!",
-      "main_intro": "Me llamo Daniel Gustavo Rodríguez Jiménez y soy Ingeniero de Software Full-Stack de Costa Rica con más de 4 años de experiencia construyendo sistemas backend escalables y aplicaciones web. He diseñado servicios backend, plataformas de autenticación y autorización, microservicios y APIs de alto rendimiento con Node.js, TypeScript, Python, PostgreSQL, Kafka y AWS, y tengo experiencia práctica creando aplicaciones web modernas con Next.js e integrando capacidades de IA mediante APIs de LLM. Me enfoco en una arquitectura mantenible, en la confiabilidad de los sistemas y en el desarrollo de software de principio a fin. Soy un gran entusiasta de la tecnología, siempre estoy aprendiendo cosas nuevas y no me conformo con lo mínimo: siempre busco que la solución a cada problema sea lo más pulida y eficiente posible.",
-
-      "This project was made using React, CSS and JavaScript.": "Este proyecto fue creado usando React, CSS y JavaScript.",
-      "I did this to show some of my skills as Software Engineer.": "Hice esto para mostrar algunas de mis habilidades como Ingeniero de Software.",
-      "If you want to know more about my work please contact me at my email: dgrj.tec@gmail.com": "Si quieres saber más sobre mi trabajo ponte en contacto conmigo a mi correo electrónico: dgrj.tec@gmail.com",
-      "Or check the links in the footer of this page.": "O consulta los enlaces en el pie de página de esta web.",
-
       "Some of my responsibilities and achievements:": "Algunas de mis responsabilidades y logros:",
+
+      "Hi, I'm": "Hola, soy",
+      "hero_tagline": "Construyo sistemas backend escalables y aplicaciones web, desde plataformas de autenticación hasta productos con inteligencia artificial.",
+      "View projects": "Ver proyectos",
+      "Contact me": "Contáctame",
+      "Download CV": "Descargar CV",
+      "4+ years": "Más de 4 años",
+      "of professional experience": "de experiencia profesional",
+      "Backend focus": "Enfoque backend",
+      "Authentication, APIs and microservices": "Autenticación, APIs y microservicios",
+      "Full-stack and AI": "Full-stack e IA",
+      "Next.js apps and LLM integration": "Apps con Next.js e integración de LLM",
+      "About me": "Sobre mí",
+      "about_1": "Soy Ingeniero de Software Full-Stack de Costa Rica con más de 4 años de experiencia construyendo sistemas backend escalables y aplicaciones web.",
+      "about_2": "He diseñado servicios backend, plataformas de autenticación y autorización, microservicios y APIs de alto rendimiento con Node.js, TypeScript, Python, PostgreSQL, Kafka y AWS. También tengo experiencia práctica creando aplicaciones web modernas con Next.js e integrando capacidades de IA mediante APIs de LLM.",
+      "about_3": "Me enfoco en una arquitectura mantenible, en la confiabilidad de los sistemas y en el desarrollo de software de principio a fin. Soy un gran entusiasta de la tecnología, siempre estoy aprendiendo cosas nuevas y no me conformo con lo mínimo: siempre busco que cada solución sea lo más pulida y eficiente posible.",
+
+      "Let's talk": "Hablemos",
+      "contact_intro": "Estoy abierto a nuevas oportunidades y colaboraciones. La mejor forma de contactarme es por correo, y también me puedes encontrar en LinkedIn y GitHub.",
+      "Email": "Correo",
+      "This portfolio was built with React, Vite and hand-written CSS.": "Este portafolio fue creado con React, Vite y CSS escrito a mano.",
+      "View the source code on GitHub": "Ver el código fuente en GitHub",
+
       "Tech Stack:": "Tecnologías:",
 
       "Senior Software Engineer - Wind River": "Ingeniero de Software Senior - Wind River",
@@ -186,8 +214,8 @@ const resources = {
       "Teamwork and Collaboration": "Trabajo en equipo y colaboración",
       "Focused on solutions": "Enfocado en soluciones",
       "Attention to detail": "Atención al detalle",
-      
       "University": "Universidad",
+      
       "university_description": "Soy graduado del Tecnológico de Costa Rica en la carrera de Ingeniería en Computación con el grado de bachillerato universitario. Debo decir que mi paso por la universidad fue muy importante por la cantidad de cosas que aprendí, no solo sobre la carrera sino también sobre aspectos de la vida e incluso sobre mi mismo. Durante la universidad tuve muchas experiencias, buenas y malas, tuve tropiezos y errores de los que tuve que aprender y levantarme. Más allá de mi talento, tuve también que poner una gran actitud y esfuerzo para lograr obtener mi título universitario y ahora con orgullo puedo decir que logré salir adelante y superar un reto enorme que ahora es la piedra angular de mi carrera profesional.",
       "Certifications": "Certificaciones",
 

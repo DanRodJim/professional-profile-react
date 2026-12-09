@@ -1,14 +1,15 @@
 # Professional Profile
 
 Personal portfolio of **Daniel Gustavo Rodríguez Jiménez**, Full-Stack Software Engineer from Costa Rica.
-I'm a versatile and adaptable engineer, always evolving and looking for new challenges. This site shows a bit about me: my studies, skills, experience, projects and hobbies.
+I'm a versatile and adaptable engineer, always evolving and looking for new challenges. This site shows a bit about me: my studies, skills, experience, projects, hobbies and how to contact me.
 
 **Live site:** https://professional-profile-danrodjim.vercel.app/
 
 ## Features
 
 - **Bilingual (English / Spanish).** Picks the visitor's browser language on the first visit, remembers an explicit choice, and keeps `<html lang>` in sync.
-- **Pages:** Main, Studies, Skills, Experience, Projects, Hobbies, About and a 404 page for unknown routes.
+- **Pages:** Home (hero, highlights and an about-me section), Studies, Skills, Experience, Projects, Hobbies, Contact and a 404 page for unknown routes.
+- **Downloadable CV** from the Home and Contact pages.
 - **Accessible components:** keyboard-friendly skill tabs (WAI-ARIA tabs pattern), collapsible sections with `aria-expanded`, and a hobbies carousel with keyboard arrows, swipe, autoplay and accessible dots.
 - **Lightweight:** inline SVG icons (no icon font), WebP images, no UI framework.
 - **Ready to share:** SEO description, Open Graph and Twitter card tags with a preview image, plus favicons for browsers and iOS.
@@ -41,10 +42,12 @@ src/
   main.jsx              Entry point (React root, i18n, Vercel Analytics)
   App.jsx               Routes and global stylesheet imports
   i18n.js               All English and Spanish translations + language detection
-  components/           Layout, Header, Nav, Footer, LanguageSelector, Slider, Icons
+  components/           Layout, Header, Nav, Footer, LanguageSelector, Slider,
+                        CvLink, Icons
   pages/                One component per route
   styles/               Global CSS files
   assets/images/        Images imported by the pages
+  assets/cv/            CV PDF offered for download
 vercel.json             Rewrites every path to index.html so deep links work
 ```
 
@@ -53,7 +56,8 @@ vercel.json             Rewrites every path to index.html so deep links work
 - **Text:** every visible string goes through `t('...')` and must exist under both `en` and `es` in `src/i18n.js`, with the same key.
 - **Experience and projects:** add an entry to the data array at the top of `src/pages/Experience.jsx` or `src/pages/Projects.jsx`.
 - **Skills:** edit `hardSkills` (name and level from 1 to 10) or `softSkills` in `src/pages/Skills.jsx`.
-- **New page:** create it in `src/pages/`, add a `<Route>` in `src/App.jsx` before the catch-all `*` route, and add a link in `src/components/Nav.jsx`.
+- **CV download:** put the PDF in `src/assets/cv/` as `cv.pdf` (or `cv-en.pdf` / `cv-es.pdf` per language). The "Download CV" buttons on Home and Contact only appear when a file is there.
+- **New page:** create it in `src/pages/`, add a `<Route>` in `src/App.jsx` before the catch-all `*` route, and add it to the `LINKS` list in `src/components/Nav.jsx`.
 - **Icons:** add a component to `src/components/Icons.jsx`; icons are sized with `font-size`.
 
 ## Credits

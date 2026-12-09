@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import Layout from './components/Layout';
 import Main from './pages/Main';
 import Studies from './pages/Studies';
@@ -6,10 +6,12 @@ import Skills from './pages/Skills';
 import Experience from './pages/Experience';
 import Projects from './pages/Projects';
 import Hobbies from './pages/Hobbies';
-import About from './pages/About';
+import Contact from './pages/Contact';
 import NotFound from './pages/NotFound';
 
 import './styles/styles.css';
+import './styles/home.css';
+import './styles/contact.css';
 import './styles/skills.css';
 import './styles/studies.css';
 import './styles/hobbies.css';
@@ -27,7 +29,9 @@ function App() {
           <Route path="experience" element={<Experience />} />
           <Route path="projects" element={<Projects />} />
           <Route path="hobbies" element={<Hobbies />} />
-          <Route path="about" element={<About />} />
+          <Route path="contact" element={<Contact />} />
+          {/* Old URL of the former "About this page", kept so shared links still work */}
+          <Route path="about" element={<Navigate to="/contact" replace />} />
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>

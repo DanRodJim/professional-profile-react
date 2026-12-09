@@ -3,96 +3,47 @@ import { NavLink } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import LanguageSelector from './LanguageSelector';
 
+const LINKS = [
+  { to: '/', label: 'Home' },
+  { to: '/studies', label: 'Studies' },
+  { to: '/skills', label: 'Skills' },
+  { to: '/experience', label: 'Experience' },
+  { to: '/projects', label: 'Projects' },
+  { to: '/hobbies', label: 'Hobbies' },
+  { to: '/contact', label: 'Contact' }
+];
+
 function Nav() {
   const { t } = useTranslation();
   const [menuOpen, setMenuOpen] = useState(false);
-  
-  const toggleMenu = () => {
-    setMenuOpen(!menuOpen);
-  };
-  
-  const closeMenu = () => {
-    setMenuOpen(false);
-  };
-  
+
+  const closeMenu = () => setMenuOpen(false);
+
   return (
     <nav>
       <LanguageSelector />
-      
-      <button 
+
+      <button
         className={`menu-toggle ${menuOpen ? 'active' : ''}`}
-        onClick={toggleMenu}
+        onClick={() => setMenuOpen((open) => !open)}
         aria-label="Toggle menu"
+        aria-expanded={menuOpen}
+        aria-controls="navMenu"
       >
         <span></span>
         <span></span>
         <span></span>
       </button>
-      
+
+      {/* NavLink adds the "active" class and aria-current="page" on its own */}
       <ul id="navMenu" className={menuOpen ? 'active' : ''}>
-        <li>
-          <NavLink 
-            to="/" 
-            onClick={closeMenu}
-            className={({ isActive }) => isActive ? 'active' : ''}
-          >
-            {t('Main')}
-          </NavLink>
-        </li>
-        <li>
-          <NavLink 
-            to="/studies" 
-            onClick={closeMenu}
-            className={({ isActive }) => isActive ? 'active' : ''}
-          >
-            {t('Studies')}
-          </NavLink>
-        </li>
-        <li>
-          <NavLink 
-            to="/skills" 
-            onClick={closeMenu}
-            className={({ isActive }) => isActive ? 'active' : ''}
-          >
-            {t('Skills')}
-          </NavLink>
-        </li>
-        <li>
-          <NavLink 
-            to="/experience" 
-            onClick={closeMenu}
-            className={({ isActive }) => isActive ? 'active' : ''}
-          >
-            {t('Experience')}
-          </NavLink>
-        </li>
-        <li>
-          <NavLink
-            to="/projects"
-            onClick={closeMenu}
-            className={({ isActive }) => isActive ? 'active' : ''}
-          >
-            {t('Projects')}
-          </NavLink>
-        </li>
-        <li>
-          <NavLink 
-            to="/hobbies" 
-            onClick={closeMenu}
-            className={({ isActive }) => isActive ? 'active' : ''}
-          >
-            {t('Hobbies')}
-          </NavLink>
-        </li>
-        <li>
-          <NavLink 
-            to="/about" 
-            onClick={closeMenu}
-            className={({ isActive }) => isActive ? 'active' : ''}
-          >
-            {t('About this page')}
-          </NavLink>
-        </li>
+        {LINKS.map(({ to, label }) => (
+          <li key={to}>
+            <NavLink to={to} onClick={closeMenu}>
+              {t(label)}
+            </NavLink>
+          </li>
+        ))}
       </ul>
     </nav>
   );
