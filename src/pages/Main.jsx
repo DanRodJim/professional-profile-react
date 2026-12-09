@@ -2,7 +2,9 @@ import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import CvLink from '../components/CvLink';
 import { ArrowRightIcon, LocationIcon } from '../components/Icons';
-import profilePic from '../assets/images/profile_picture.jpg';
+import profile180 from '../assets/images/profile-180.webp';
+import profile280 from '../assets/images/profile-280.webp';
+import profile360 from '../assets/images/profile-360.webp';
 import PageTitle from '../components/PageTitle';
 
 const highlights = [
@@ -19,7 +21,11 @@ function Main() {
       <PageTitle />
       <section className="content-main hero">
         <img
-          src={profilePic}
+          src={profile360}
+          srcSet={`${profile180} 180w, ${profile280} 280w, ${profile360} 360w`}
+          sizes="(max-width: 768px) 140px, 180px"
+          width="180"
+          height="180"
           alt={t('Daniel Gustavo Rodriguez Jimenez')}
           className="hero-photo"
         />

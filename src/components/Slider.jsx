@@ -5,6 +5,8 @@ import usePrefersReducedMotion from '../hooks/usePrefersReducedMotion';
 
 const AUTOPLAY_MS = 5000;
 const SWIPE_THRESHOLD = 50;
+// Slider is full width up to 900px (see .slider-container)
+const IMAGE_SIZES = '(max-width: 900px) 100vw, 900px';
 
 function Slider({ slides }) {
   const { t } = useTranslation();
@@ -71,7 +73,11 @@ function Slider({ slides }) {
           >
             <img
               src={slide.image}
+              srcSet={slide.srcSet}
+              sizes={slide.srcSet ? IMAGE_SIZES : undefined}
               alt={t(slide.title)}
+              // The first slide is the largest thing on screen: fetch it first
+              fetchPriority={index === 0 ? 'high' : undefined}
             />
             <div className="slide-caption">
               <h3>{t(slide.title)}</h3>

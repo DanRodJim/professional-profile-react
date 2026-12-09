@@ -8,9 +8,9 @@ function Layout() {
     <>
       <Header />
       <Nav />
-      <div id="content">
+      <main id="content">
         <Outlet />
-      </div>
+      </main>
       <Footer />
     </>
   );

@@ -78,3 +78,13 @@
     color: rgb(148, 163, 184);
     font-size: 0.9rem;
 }
+
+#content .site-credits a {
+    color: rgb(147, 197, 253);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+#content .site-credits a:hover {
+    color: rgb(191, 219, 254);
+}
