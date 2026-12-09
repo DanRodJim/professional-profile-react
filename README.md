@@ -16,9 +16,9 @@ I'm a versatile and adaptable engineer, always evolving and looking for new chal
 
 ## Tech stack
 
-- [React 19](https://react.dev/) + [Vite](https://vite.dev/) (JavaScript/JSX)
-- [React Router](https://reactrouter.com/) for client-side routing
-- [i18next](https://www.i18next.com/) + react-i18next for translations
+- [React 19](https://react.dev/) + [Vite 8](https://vite.dev/) (JavaScript/JSX)
+- [React Router 7](https://reactrouter.com/) for client-side routing
+- [i18next 27](https://www.i18next.com/) + react-i18next 18 for translations
 - Hand-written CSS with the [Inter](https://rsms.me/inter/) font, self-hosted via Fontsource
 - Deployed on [Vercel](https://vercel.com/) with Vercel Analytics
 
