@@ -13,7 +13,7 @@ const resources = {
       "About this page": "About this page",
       "Language": "Language",
 
-      "Daniel Gustavo Rodriguez Jimenez": "Daniel Gustavo Rodriguez Jimenez",
+      "Daniel Gustavo Rodriguez Jimenez": "Daniel Gustavo Rodríguez Jiménez",
       "Full-Stack Software Engineer": "Full-Stack Software Engineer",
 
       "Hello and welcome to my profile page!": "Hello and welcome to my profile page!",

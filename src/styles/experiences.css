@@ -1,14 +1,14 @@
 .experience-list {
-    margin: 15px 0 15px 40px;
+    margin: 12px 0 16px 22px;
     padding: 0;
     color: rgb(229, 231, 235);
 }
 
 .experience-list li {
-    margin-bottom: 10px;
-    line-height: 1.8;
-    text-align: justify;
-    font-size: large;
+    margin-bottom: 8px;
+    padding-left: 4px;
+    line-height: 1.6;
+    font-size: 1.0625rem;
     list-style-type: disc;
 }
 
