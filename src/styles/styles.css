@@ -17,43 +17,82 @@ body {
     min-height: 100vh;
 }
 
-header {
-    width: 100%;
-    background-color: rgb(17, 24, 39);
+/* ---------- Site header: one sticky bar with brand, menu and language ---------- */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: rgba(17, 24, 39, 0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgb(30, 41, 59);
+}
+
+.site-header-inner {
     position: relative;
-    z-index: 101;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    max-width: 1200px;
+    height: 64px;
+    margin: 0 auto;
+    padding: 0 24px;
 }
 
-header h2 {
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
     color: rgb(229, 231, 235);
-    padding: 20px 30px 0 30px;
 }
 
-/* Was an <h4>; kept as a paragraph so the heading levels don't skip */
-header .header-role {
-    color: rgb(203, 213, 225);
-    padding: 5px 30px 20px 30px;
+.brand:hover {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+
+.brand:focus-visible {
+    outline: 2px solid rgb(96, 165, 250);
+    outline-offset: 4px;
+    border-radius: 6px;
+}
+
+.brand-logo {
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.25;
+}
+
+.brand-name {
+    font-size: 1.05rem;
     font-weight: 700;
 }
 
+.brand-role {
+    color: rgb(148, 163, 184);
+    font-size: 0.8rem;
+}
+
 nav {
-    width: 100%;
-    height: 44px;
-    background-color: rgb(17, 24, 39);
-    border: 2px solid rgb(30, 41, 59);
-    border-radius: 0 0 6px 6px;
-    position: relative;
-    z-index: 101;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 16px;
+    height: 100%;
 }
 
 nav ul {
     list-style: none;
     display: flex;
-    height: 100%;
-}
-
-nav ul li {
-    flex: 1;
+    align-items: center;
+    gap: 2px;
     height: 100%;
 }
 
@@ -61,49 +100,54 @@ nav ul li a {
     position: relative;
     display: flex;
     align-items: center;
-    justify-content: center;
-    height: 100%;
-    color: rgb(229, 231, 235);
-    z-index: 1;
-}
-
-nav ul li a::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background-color: rgb(37, 99, 235);
-    opacity: 0;
-    transition: opacity 300ms ease;
+    height: 36px;
+    padding: 0 12px;
     border-radius: 6px;
-    z-index: -1;
+    color: rgb(203, 213, 225);
+    font-size: 0.95rem;
+    white-space: nowrap;
+    transition: background-color 200ms ease, color 200ms ease;
 }
 
-nav ul li a:hover::after {
-    opacity: 1;
+nav ul li a:hover {
+    background-color: rgba(37, 99, 235, 0.15);
+    color: rgb(255, 255, 255);
+    text-decoration: none;
 }
 
-/* Current page (NavLink adds .active and aria-current="page") */
+nav ul li a:focus-visible {
+    outline: 2px solid rgb(96, 165, 250);
+    outline-offset: -2px;
+}
+
+/* Current page (NavLink adds .active and aria-current="page"): underline on the bar's edge */
 nav ul li a.active {
     color: rgb(255, 255, 255);
     font-weight: 600;
-    box-shadow: inset 0 -3px 0 rgb(37, 99, 235);
+}
+
+nav ul li a.active::after {
+    content: "";
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    bottom: -14px;
+    height: 3px;
+    border-radius: 3px;
+    background-color: rgb(37, 99, 235);
 }
 
 .menu-toggle {
     display: none;
     flex-direction: column;
     justify-content: space-around;
+    flex-shrink: 0;
     width: 30px;
     height: 25px;
-    background: transparent;
-    border: none;
-    cursor: pointer;
     padding: 0;
-    position: absolute;
-    right: 20px;
-    top: 50%;
-    transform: translateY(-50%);
-    z-index: 10;
+    border: none;
+    background: transparent;
+    cursor: pointer;
 }
 
 .menu-toggle span {
@@ -124,6 +168,71 @@ nav ul li a.active {
 
 .menu-toggle.active span:nth-child(3) {
     transform: rotate(-45deg) translate(7px, -7px);
+}
+
+/* Not enough room for the full menu: collapse it behind the toggle */
+@media (max-width: 1120px) {
+    .site-header-inner {
+        gap: 12px;
+        height: 60px;
+        padding: 0 16px;
+    }
+
+    nav {
+        gap: 14px;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    nav ul {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        height: auto;
+        max-height: 0;
+        overflow: hidden;
+        background-color: rgb(17, 24, 39);
+        /* visibility keeps the collapsed links out of the keyboard tab order */
+        visibility: hidden;
+        transition: max-height 0.3s ease, visibility 0s linear 0.3s;
+    }
+
+    nav ul.active {
+        max-height: 500px;
+        visibility: visible;
+        border-bottom: 1px solid rgb(30, 41, 59);
+        transition: max-height 0.3s ease;
+    }
+
+    nav ul li + li {
+        border-top: 1px solid rgb(30, 41, 59);
+    }
+
+    nav ul li a {
+        height: 48px;
+        padding: 0 24px;
+        border-radius: 0;
+    }
+
+    nav ul li a.active {
+        box-shadow: inset 3px 0 0 rgb(37, 99, 235);
+    }
+
+    nav ul li a.active::after {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .brand-role {
+        display: none;
+    }
 }
 
 /* Chrome, Edge, Safari */
@@ -260,51 +369,6 @@ a:hover {
 }
 
 @media (max-width: 768px) {
-    .menu-toggle {
-        display: flex;
-    }
-    
-    nav {
-        height: 50px;
-    }
-    
-    nav ul {
-        position: absolute;
-        top: 50px;
-        left: 0;
-        right: 0;
-        flex-direction: column;
-        background-color: rgb(17, 24, 39);
-        border: 2px solid rgb(30, 41, 59);
-        border-top: none;
-        border-radius: 0 0 6px 6px;
-        height: 0;
-        max-height: 0;
-        overflow: hidden;
-        transition: all 0.3s ease;
-        z-index: 100;
-    }
-    
-    nav ul.active {
-        height: auto;
-        max-height: 1000px;
-    }
-    
-    nav ul li {
-        /* flex: 1 from the desktop row would override the height in this column */
-        flex: none;
-        height: 45px;
-        border-bottom: 1px solid rgb(30, 41, 59);
-    }
-
-    nav ul li a.active {
-        box-shadow: inset 3px 0 0 rgb(37, 99, 235);
-    }
-    
-    nav ul li:last-child {
-        border-bottom: none;
-    }
-    
     #content {
         width: 95%;
         margin: 15px auto;

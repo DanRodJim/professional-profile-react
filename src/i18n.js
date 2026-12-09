@@ -12,6 +12,7 @@ const resources = {
       "Hobbies": "Hobbies",
       "Contact": "Contact",
       "Language": "Language",
+      "Main menu": "Main menu",
 
       "Daniel Gustavo Rodriguez Jimenez": "Daniel Gustavo Rodríguez Jiménez",
       "Full-Stack Software Engineer": "Full-Stack Software Engineer",
@@ -140,6 +141,7 @@ const resources = {
       "Hobbies": "Pasatiempos",
       "Contact": "Contacto",
       "Language": "Idioma",
+      "Main menu": "Menú principal",
 
       "Daniel Gustavo Rodriguez Jimenez": "Daniel Gustavo Rodríguez Jiménez",
       "Full-Stack Software Engineer": "Ingeniero de Software Full-Stack",

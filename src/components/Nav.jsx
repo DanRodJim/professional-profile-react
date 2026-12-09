@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { NavLink } from 'react-router-dom';
+import { NavLink, useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import LanguageSelector from './LanguageSelector';
 
@@ -15,15 +15,33 @@ const LINKS = [
 
 function Nav() {
   const { t } = useTranslation();
+  const { pathname } = useLocation();
   const [menuOpen, setMenuOpen] = useState(false);
+  const [lastPathname, setLastPathname] = useState(pathname);
 
-  const closeMenu = () => setMenuOpen(false);
+  // Close the mobile menu on any navigation (including the brand link)
+  if (pathname !== lastPathname) {
+    setLastPathname(pathname);
+    setMenuOpen(false);
+  }
 
   return (
-    <nav>
+    <nav aria-label={t('Main menu')}>
+      {/* NavLink adds the "active" class and aria-current="page" on its own */}
+      <ul id="navMenu" className={menuOpen ? 'active' : ''}>
+        {LINKS.map(({ to, label }) => (
+          <li key={to}>
+            <NavLink to={to} onClick={() => setMenuOpen(false)}>
+              {t(label)}
+            </NavLink>
+          </li>
+        ))}
+      </ul>
+
       <LanguageSelector />
 
       <button
+        type="button"
         className={`menu-toggle ${menuOpen ? 'active' : ''}`}
         onClick={() => setMenuOpen((open) => !open)}
         aria-label="Toggle menu"
@@ -34,17 +52,6 @@ function Nav() {
         <span></span>
         <span></span>
       </button>
-
-      {/* NavLink adds the "active" class and aria-current="page" on its own */}
-      <ul id="navMenu" className={menuOpen ? 'active' : ''}>
-        {LINKS.map(({ to, label }) => (
-          <li key={to}>
-            <NavLink to={to} onClick={closeMenu}>
-              {t(label)}
-            </NavLink>
-          </li>
-        ))}
-      </ul>
     </nav>
   );
 }
