@@ -12,20 +12,53 @@
     list-style-type: disc;
 }
 
-.experience-image {
-    float: right;
-    width: 250px;
-    height: auto;
-    margin-left: 50px;
-    border-radius: 6px;
-    margin-top: 15px;
-    border-radius: 6px;
+/* Job header: small logo next to title and dates */
+.job-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 8px;
+}
+
+#content .job-header h2 {
+    margin: 0;
+}
+
+#content .job-header h3 {
+    margin: 2px 0 0;
+}
+
+.job-logo {
+    width: 64px;
+    height: 64px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    object-fit: contain;
+    background-color: rgb(255, 255, 255);
+}
+
+.job-logo-placeholder {
+    display: grid;
+    place-items: center;
+    background-color: rgba(37, 99, 235, 0.15);
+    color: rgb(96, 165, 250);
+    font-size: 1.6rem;
 }
 
 .tech-stack {
-    margin-top: 15px;
-    padding-top: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-top: 16px;
+    padding-top: 16px;
     border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.tech-stack-label {
+    color: rgb(148, 163, 184);
+    font-size: 0.9rem;
+    font-weight: 600;
 }
 
 #content h3 {
@@ -36,11 +69,16 @@
 }
 
 @media (max-width: 768px) {
-    .experience-image {
-        float: none;
-        display: block;
-        width: 100%;
-        max-width: 400px;
-        margin: 0 auto 20px auto;
+    .job-logo {
+        width: 52px;
+        height: 52px;
     }
+
+    #content .job-header h2 {
+        font-size: 1.2rem;
+    }
+}
+
+.project-links {
+    margin-top: 16px;
 }

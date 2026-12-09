@@ -1,9 +1,12 @@
 import { useTranslation } from 'react-i18next';
+import { ExternalLinkIcon } from '../components/Icons';
+import TechChips from '../components/TechChips';
 
 const projects = [
   {
     title: 'Travel Planning Platform',
     dates: '2025 - Present',
+    url: 'https://www.tabibitotravel.com',
     items: [
       'Designed and developed a full-stack travel planning platform for managing trips, flights, accommodations, activities, expenses, and travel companions.',
       'Built scalable REST APIs using FastAPI and PostgreSQL following clean architecture principles and structured data access patterns.',
@@ -30,9 +33,19 @@ function Projects() {
               <li key={item}>{t(item)}</li>
             ))}
           </ul>
-          <p className="tech-stack">
-            <strong>{t('Tech Stack:')}</strong> {project.stack}
-          </p>
+          <TechChips stack={project.stack} />
+          {project.url && (
+            <div className="project-links">
+              <a
+                href={project.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-primary"
+              >
+                {t('Visit site')} <ExternalLinkIcon />
+              </a>
+            </div>
+          )}
         </div>
       ))}
     </>

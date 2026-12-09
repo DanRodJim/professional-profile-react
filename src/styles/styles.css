@@ -409,3 +409,23 @@ a:hover {
     border-color: rgb(37, 99, 235);
     color: rgb(255, 255, 255);
 }
+
+/* Tags (tech stacks, skills) */
+.chips {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 12px;
+    border-radius: 999px;
+    border: 1px solid rgba(96, 165, 250, 0.3);
+    background-color: rgba(37, 99, 235, 0.12);
+    color: rgb(219, 234, 254);
+    font-size: 0.9rem;
+    line-height: 1.3;
+}

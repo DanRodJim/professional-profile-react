@@ -1,60 +1,100 @@
-.collapsible {
-    background-color: rgb(30, 41, 59);
+/* Education card */
+.degree {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.degree-icon,
+.cert-icon {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background-color: rgba(37, 99, 235, 0.15);
+    color: rgb(96, 165, 250);
+}
+
+.degree-icon {
+    width: 56px;
+    height: 56px;
+    font-size: 1.6rem;
+}
+
+#content .degree-title {
+    margin: 0;
     color: rgb(229, 231, 235);
-    cursor: pointer;
-    padding: 18px;
-    width: 100%;
-    border: none;
-    text-align: left;
-    font-size: 16px;
-    border-radius: 6px;
-    margin-bottom: 5px;
+    font-size: 1.15rem;
+    font-style: normal;
+    font-weight: 600;
 }
 
-.collapsible:hover,
-.collapsible.active {
-    background-color: rgb(37, 99, 235);
+#content .degree-meta {
+    margin: 2px 0 0;
+    color: rgb(148, 163, 184);
+    font-size: 0.95rem;
 }
 
-.collapsible::after {
-    content: "+";
-    float: right;
-    font-size: 18px;
+/* Certifications grid */
+.cert-grid {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 14px;
+    margin-top: 8px;
 }
 
-.collapsible.active::after {
-    content: "−";
-}
-
-.collapsible-content {
-    background-color: rgb(30, 41, 59);
-    max-height: 0;
-    overflow: hidden;
-    transition: max-height 0.3s ease, opacity 0.2s ease;
-    border-radius: 0 0 6px 6px;
-    border-left: 3px solid rgb(37, 99, 235);
-    opacity: 0;
-    padding: 0 26px;
-}
-
-.collapsible-content p {
-    padding: 18px 0;
+.cert-card {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    height: 100%;
+    padding: 16px;
+    border-radius: 8px;
+    border: 1px solid rgba(148, 163, 184, 0.15);
+    background-color: rgb(17, 24, 39);
     color: rgb(229, 231, 235);
-    line-height: 1.8;
-    font-size: 1rem;
+    transition: border-color 200ms ease, transform 200ms ease;
 }
 
-.collapsible-wrapper {
-    margin-bottom: 20px;
+.cert-card:hover {
+    border-color: rgb(37, 99, 235);
+    color: rgb(229, 231, 235);
+    text-decoration: none;
+    transform: translateY(-2px);
 }
 
-.collapsible.active + .collapsible-content {
-    opacity: 1;
+.cert-card:focus-visible {
+    outline: 2px solid rgb(96, 165, 250);
+    outline-offset: 2px;
 }
 
-.certifications-list {
-    margin: 18px 0 0 18px;
+.cert-icon {
+    width: 36px;
+    height: 36px;
+    margin-bottom: 4px;
+    font-size: 1.1rem;
 }
-.certifications-list li + li {
-    margin-top: 1em;
+
+.cert-title {
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.cert-meta {
+    color: rgb(148, 163, 184);
+    font-size: 0.9rem;
+}
+
+/* Pushed to the bottom so links line up across cards of different heights */
+.cert-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: auto;
+    padding-top: 6px;
+    color: rgb(96, 165, 250);
+    font-size: 0.9rem;
+    font-weight: 600;
 }

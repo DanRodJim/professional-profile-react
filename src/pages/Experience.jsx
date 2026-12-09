@@ -1,6 +1,8 @@
 import { useTranslation } from 'react-i18next';
 import windriverLogo from '../assets/images/windriver-logo.jpg';
 import golabsLogo from '../assets/images/golabs-logo.jpg';
+import TechChips from '../components/TechChips';
+import { BriefcaseIcon } from '../components/Icons';
 
 const experiences = [
   {
@@ -49,23 +51,27 @@ function Experience() {
   return (
     <>
       {experiences.map((job) => (
-        <div className="content-main" key={job.title}>
-          {job.logo && (
-            <img src={job.logo} alt={job.logoAlt} className="experience-image" />
-          )}
-
-          <h2>{t(job.title)}</h2>
-          <h3>{t(job.dates)}</h3>
-          <p><strong>{t('Some of my responsibilities and achievements:')}</strong></p>
+        <article className="content-main job" key={job.title}>
+          <div className="job-header">
+            {job.logo ? (
+              <img src={job.logo} alt={job.logoAlt} className="job-logo" />
+            ) : (
+              <span className="job-logo job-logo-placeholder" aria-hidden="true">
+                <BriefcaseIcon />
+              </span>
+            )}
+            <div>
+              <h2>{t(job.title)}</h2>
+              <h3>{t(job.dates)}</h3>
+            </div>
+          </div>
           <ul className="experience-list">
             {job.items.map((item) => (
               <li key={item}>{t(item)}</li>
             ))}
           </ul>
-          <p className="tech-stack">
-            <strong>{t('Tech Stack:')}</strong> {job.stack}
-          </p>
-        </div>
+          <TechChips stack={job.stack} />
+        </article>
       ))}
     </>
   );

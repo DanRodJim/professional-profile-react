@@ -15,7 +15,6 @@ const resources = {
 
       "Daniel Gustavo Rodriguez Jimenez": "Daniel Gustavo Rodríguez Jiménez",
       "Full-Stack Software Engineer": "Full-Stack Software Engineer",
-      "Some of my responsibilities and achievements:": "Some of my responsibilities and achievements:",
 
       "Hi, I'm": "Hi, I'm",
       "hero_tagline": "I build scalable backend systems and web applications, from authentication platforms to AI-powered products.",
@@ -65,6 +64,7 @@ const resources = {
 
       "Travel Planning Platform": "Travel Planning Platform",
       "2025 - Present": "2025 - Present",
+      "Visit site": "Visit site",
       "Designed and developed a full-stack travel planning platform for managing trips, flights, accommodations, activities, expenses, and travel companions.": "Designed and developed a full-stack travel planning platform for managing trips, flights, accommodations, activities, expenses, and travel companions.",
       "Built scalable REST APIs using FastAPI and PostgreSQL following clean architecture principles and structured data access patterns.": "Built scalable REST APIs using FastAPI and PostgreSQL following clean architecture principles and structured data access patterns.",
       "Implemented JWT and OAuth 2.0 authentication with role-based access control and request validation.": "Implemented JWT and OAuth 2.0 authentication with role-based access control and request validation.",
@@ -84,10 +84,22 @@ const resources = {
       
       "Hard Skills": "Hard Skills",
       "Soft Skills": "Soft Skills",
-      "Level {{level}} out of 10": "Level {{level}} out of 10",
+      "Technical skills by area": "Technical skills by area",
+      "Proficiency levels": "Proficiency levels",
+      "Advanced": "Advanced",
+      "Intermediate": "Intermediate",
+      "Basic": "Basic",
+      "Languages": "Languages",
+      "Backend": "Backend",
+      "Databases": "Databases",
+      "Authentication": "Authentication",
+      "Architecture": "Architecture",
+      "Cloud & DevOps": "Cloud & DevOps",
+      "AI": "AI",
+      "Frontend": "Frontend",
+      "Tools & practices": "Tools & practices",
       "LLM Integration": "LLM Integration",
       "Microservices": "Microservices",
-      "These are my hard skills and the level of mastery I have in them:": "These are my hard skills and the level of mastery I have in them:",
       "These are some attributes that define me as a worker and as a person:": "These are some attributes that define me as a worker and as a person:",
       
       "Problem Solving": "Problem Solving",
@@ -102,10 +114,14 @@ const resources = {
       "Teamwork and Collaboration": "Teamwork and Collaboration",
       "Focused on solutions": "Focused on solutions",
       "Attention to detail": "Attention to detail",
-      "University": "University",
       
       "university_description": "I graduated from the Costa Rica Institute of Technology with a Bachelor's degree in Computer Engineering. I must say that my time at university was very important because of the amount I learned, not only about my field of study but also about aspects of life and even about myself. During my university years, I had many experiences, both good and bad; I faced setbacks and made mistakes from which I had to learn and overcome. Beyond my talent, I also had to demonstrate a strong attitude and great effort to earn my degree, and now I can proudly say that I succeeded and overcame a huge challenge that is now the cornerstone of my professional career.",
       "Certifications": "Certifications",
+      "Education": "Education",
+      "B.S. in Computer Engineering": "B.S. in Computer Engineering",
+      "View credential": "View credential",
+      "February 2026": "February 2026",
+      "July 2025": "July 2025",
 
       "Page not found": "Page not found",
       "The page you are looking for doesn't exist or has been moved.": "The page you are looking for doesn't exist or has been moved.",
@@ -127,7 +143,6 @@ const resources = {
 
       "Daniel Gustavo Rodriguez Jimenez": "Daniel Gustavo Rodríguez Jiménez",
       "Full-Stack Software Engineer": "Ingeniero de Software Full-Stack",
-      "Some of my responsibilities and achievements:": "Algunas de mis responsabilidades y logros:",
 
       "Hi, I'm": "Hola, soy",
       "hero_tagline": "Construyo sistemas backend escalables y aplicaciones web, desde plataformas de autenticación hasta productos con inteligencia artificial.",
@@ -177,6 +192,7 @@ const resources = {
 
       "Travel Planning Platform": "Plataforma de Planificación de Viajes",
       "2025 - Present": "2025 - Actualidad",
+      "Visit site": "Visitar sitio",
       "Designed and developed a full-stack travel planning platform for managing trips, flights, accommodations, activities, expenses, and travel companions.": "Diseñé y desarrollé una plataforma full-stack de planificación de viajes para gestionar viajes, vuelos, alojamientos, actividades, gastos y acompañantes.",
       "Built scalable REST APIs using FastAPI and PostgreSQL following clean architecture principles and structured data access patterns.": "Construí APIs REST escalables con FastAPI y PostgreSQL siguiendo principios de arquitectura limpia y patrones estructurados de acceso a datos.",
       "Implemented JWT and OAuth 2.0 authentication with role-based access control and request validation.": "Implementé autenticación con JWT y OAuth 2.0, con control de acceso basado en roles y validación de solicitudes.",
@@ -196,10 +212,22 @@ const resources = {
       
       "Hard Skills": "Habilidades Técnicas",
       "Soft Skills": "Habilidades Blandas",
-      "Level {{level}} out of 10": "Nivel {{level}} de 10",
+      "Technical skills by area": "Habilidades técnicas por área",
+      "Proficiency levels": "Niveles de dominio",
+      "Advanced": "Avanzado",
+      "Intermediate": "Intermedio",
+      "Basic": "Básico",
+      "Languages": "Lenguajes",
+      "Backend": "Backend",
+      "Databases": "Bases de datos",
+      "Authentication": "Autenticación",
+      "Architecture": "Arquitectura",
+      "Cloud & DevOps": "Cloud y DevOps",
+      "AI": "Inteligencia artificial",
+      "Frontend": "Frontend",
+      "Tools & practices": "Herramientas y prácticas",
       "LLM Integration": "Integración de LLM",
       "Microservices": "Microservicios",
-      "These are my hard skills and the level of mastery I have in them:": "Estas son mis habilidades técnicas y el nivel de dominio que tengo en ellas:",
       "These are some attributes that define me as a worker and as a person:": "Estos son algunos atributos que me definen como trabajador y como persona:",
       
       "Problem Solving": "Solución de problemas",
@@ -214,10 +242,14 @@ const resources = {
       "Teamwork and Collaboration": "Trabajo en equipo y colaboración",
       "Focused on solutions": "Enfocado en soluciones",
       "Attention to detail": "Atención al detalle",
-      "University": "Universidad",
       
       "university_description": "Soy graduado del Tecnológico de Costa Rica en la carrera de Ingeniería en Computación con el grado de bachillerato universitario. Debo decir que mi paso por la universidad fue muy importante por la cantidad de cosas que aprendí, no solo sobre la carrera sino también sobre aspectos de la vida e incluso sobre mi mismo. Durante la universidad tuve muchas experiencias, buenas y malas, tuve tropiezos y errores de los que tuve que aprender y levantarme. Más allá de mi talento, tuve también que poner una gran actitud y esfuerzo para lograr obtener mi título universitario y ahora con orgullo puedo decir que logré salir adelante y superar un reto enorme que ahora es la piedra angular de mi carrera profesional.",
       "Certifications": "Certificaciones",
+      "Education": "Educación",
+      "B.S. in Computer Engineering": "Bachillerato en Ingeniería en Computación",
+      "View credential": "Ver credencial",
+      "February 2026": "Febrero 2026",
+      "July 2025": "Julio 2025",
 
       "Page not found": "Página no encontrada",
       "The page you are looking for doesn't exist or has been moved.": "La página que buscas no existe o fue movida.",
